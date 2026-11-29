@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T13:12Z",
+ "uppdaterad": "2026-11-29T13:31Z",
  "titlar": [
   {
    "id": "ts418689",
@@ -128,24 +128,6 @@
    "tillagd": "2026-06-17"
   },
   {
-   "id": "ts439006",
-   "typ": "serie",
-   "titel": "Reunion",
-   "originaltitel": "Reunion",
-   "ar": 2025,
-   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
-   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2026-10-13"
-  },
-  {
    "id": "ts21447",
    "typ": "serie",
    "titel": "Luther",
@@ -165,6 +147,24 @@
    "tillagd": "2024-01-17"
   },
   {
+   "id": "ts439006",
+   "typ": "serie",
+   "titel": "Reunion",
+   "originaltitel": "Reunion",
+   "ar": 2025,
+   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
+   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2026-10-13"
+  },
+  {
    "id": "ts10018",
    "typ": "serie",
    "titel": "Svarte Orm",
@@ -180,6 +180,24 @@
    "imdb": 8,
    "sasonger": 4,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts305546",
+   "typ": "serie",
+   "titel": "Signora Volpe",
+   "originaltitel": "Signora Volpe",
+   "ar": 2022,
+   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
+   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.2,
+   "sasonger": 3,
+   "tillagd": "2026-10-27"
   },
   {
    "id": "ts450529",
@@ -215,24 +233,6 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
-  },
-  {
-   "id": "ts305546",
-   "typ": "serie",
-   "titel": "Signora Volpe",
-   "originaltitel": "Signora Volpe",
-   "ar": 2022,
-   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
-   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.2,
-   "sasonger": 3,
-   "tillagd": "2026-10-27"
   },
   {
    "id": "ts20116",
@@ -271,23 +271,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts4618",
-   "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
-  },
-  {
    "id": "ts18877",
    "typ": "serie",
    "titel": "'Allå, 'allå, 'emliga armén",
@@ -306,6 +289,23 @@
    "tillagd": "2026-11-25"
   },
   {
+   "id": "ts4618",
+   "typ": "serie",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
+  },
+  {
    "id": "ts414531",
    "typ": "serie",
    "titel": "After the Flood",
@@ -321,44 +321,6 @@
    "imdb": 6.6,
    "sasonger": 2,
    "tillagd": "2026-08-25"
-  },
-  {
-   "id": "ts20528",
-   "typ": "serie",
-   "titel": "Ett fall för Vera",
-   "originaltitel": "Vera",
-   "ar": 2011,
-   "beskrivning": "Den charmiga men mycket sarkastiska kriminalkommissarien Vera Stanhope löser mord tillsammans med sin unga assistent i Northumberland County.",
-   "bild": "https://images.justwatch.com/poster/354873653/s166/vera.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/vera",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 8.2,
-   "sasonger": 14,
-   "tillagd": "2026-03-02"
-  },
-  {
-   "id": "ts22228",
-   "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
   },
   {
    "id": "ts286379",
@@ -398,6 +360,25 @@
    "tillagd": "2026-09-29"
   },
   {
+   "id": "ts22228",
+   "typ": "serie",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
+  },
+  {
    "id": "ts11564",
    "typ": "serie",
    "titel": "Mord i Paradiset",
@@ -414,6 +395,24 @@
    "imdb": 7.8,
    "sasonger": 15,
    "tillagd": "2026-04-15"
+  },
+  {
+   "id": "ts2287",
+   "typ": "serie",
+   "titel": "Poirot",
+   "originaltitel": "Poirot",
+   "ar": 1989,
+   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
+   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.6,
+   "sasonger": 13,
+   "tillagd": "2022-05-24"
   },
   {
    "id": "ts36929",
@@ -433,6 +432,25 @@
    "imdb": 8.4,
    "sasonger": 7,
    "tillagd": "2026-05-06"
+  },
+  {
+   "id": "ts20528",
+   "typ": "serie",
+   "titel": "Ett fall för Vera",
+   "originaltitel": "Vera",
+   "ar": 2011,
+   "beskrivning": "Den charmiga men mycket sarkastiska kriminalkommissarien Vera Stanhope löser mord tillsammans med sin unga assistent i Northumberland County.",
+   "bild": "https://images.justwatch.com/poster/354873653/s166/vera.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/vera",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.2,
+   "sasonger": 14,
+   "tillagd": "2026-03-02"
   },
   {
    "id": "ts258950",
@@ -508,38 +526,22 @@
    "tillagd": "2024-11-01"
   },
   {
-   "id": "ts2287",
+   "id": "ts441490",
    "typ": "serie",
-   "titel": "Poirot",
-   "originaltitel": "Poirot",
-   "ar": 1989,
-   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
-   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
+   "titel": "Lynley",
+   "originaltitel": "Lynley",
+   "ar": 2025,
+   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
+   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
    "genrer": [
     "crm",
     "drm",
     "trl"
    ],
-   "imdb": 8.6,
-   "sasonger": 13,
-   "tillagd": "2022-05-24"
-  },
-  {
-   "id": "ts351780",
-   "typ": "serie",
-   "titel": "The Light in the Hall",
-   "originaltitel": "Y Golau",
-   "ar": 2022,
-   "beskrivning": "Sharon Roberts sörjer fortfarande sin dotter Ela, som försvann 18 år tidigare. Strax efter Elas försvinnande erkänner den tystlåtne trädgårdsmästaren Joe att han är skyldig till hennes mord, men vägrar avslöja vad han har gjort med kroppen.",
-   "bild": "https://images.justwatch.com/poster/307480365/s166/the-light-in-the-hall.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-light-in-the-hall",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": null,
-   "sasonger": 2,
-   "tillagd": "2025-09-10"
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2025-08-28"
   },
   {
    "id": "ts357650",
@@ -559,6 +561,22 @@
    "tillagd": "2026-05-20"
   },
   {
+   "id": "ts351780",
+   "typ": "serie",
+   "titel": "The Light in the Hall",
+   "originaltitel": "Y Golau",
+   "ar": 2022,
+   "beskrivning": "Sharon Roberts sörjer fortfarande sin dotter Ela, som försvann 18 år tidigare. Strax efter Elas försvinnande erkänner den tystlåtne trädgårdsmästaren Joe att han är skyldig till hennes mord, men vägrar avslöja vad han har gjort med kroppen.",
+   "bild": "https://images.justwatch.com/poster/307480365/s166/the-light-in-the-hall.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-light-in-the-hall",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": null,
+   "sasonger": 2,
+   "tillagd": "2025-09-10"
+  },
+  {
    "id": "ts5804",
    "typ": "serie",
    "titel": "Helt hysteriskt",
@@ -574,24 +592,6 @@
    "imdb": 8.2,
    "sasonger": 6,
    "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts321801",
-   "typ": "serie",
-   "titel": "Sherwood",
-   "originaltitel": "Sherwood",
-   "ar": 2022,
-   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
-   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.4,
-   "sasonger": 3,
-   "tillagd": "2025-04-15"
   },
   {
    "id": "ts311095",
@@ -613,21 +613,21 @@
    "tillagd": "2026-11-05"
   },
   {
-   "id": "ts21686",
+   "id": "ts321801",
    "typ": "serie",
-   "titel": "Ett herrans liv",
-   "originaltitel": "The Vicar of Dibley",
-   "ar": 1994,
-   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
-   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
+   "titel": "Sherwood",
+   "originaltitel": "Sherwood",
+   "ar": 2022,
+   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
+   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
    "genrer": [
-    "cmy",
-    "eur"
+    "crm",
+    "drm"
    ],
-   "imdb": 8,
-   "sasonger": 5,
-   "tillagd": "2024-01-11"
+   "imdb": 7.4,
+   "sasonger": 3,
+   "tillagd": "2025-04-15"
   },
   {
    "id": "ts261229",
@@ -645,6 +645,41 @@
    "imdb": 7.1,
    "sasonger": 3,
    "tillagd": "2025-02-19"
+  },
+  {
+   "id": "ts21686",
+   "typ": "serie",
+   "titel": "Ett herrans liv",
+   "originaltitel": "The Vicar of Dibley",
+   "ar": 1994,
+   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
+   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8,
+   "sasonger": 5,
+   "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts472788",
@@ -697,42 +732,6 @@
    "imdb": 7.1,
    "sasonger": 1,
    "tillagd": "2026-08-21"
-  },
-  {
-   "id": "ts441490",
-   "typ": "serie",
-   "titel": "Lynley",
-   "originaltitel": "Lynley",
-   "ar": 2025,
-   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
-   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2025-08-28"
-  },
-  {
-   "id": "ts446708",
-   "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
   },
   {
    "id": "ts20228",
@@ -859,24 +858,6 @@
    "tillagd": "2024-12-18"
   },
   {
-   "id": "ts39247",
-   "typ": "serie",
-   "titel": "The Murder Room",
-   "originaltitel": "The Murder Room",
-   "ar": 2005,
-   "beskrivning": "Kommissarie Dalgliesh utreder ett mordfall där en person hittats mördad på ett sätt som liknar ett historiskt brottsfall på ett museum.",
-   "bild": "https://images.justwatch.com/poster/191876692/s166/the-murder-room.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-murder-room",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.1,
-   "sasonger": 1,
-   "tillagd": "2026-09-25"
-  },
-  {
    "id": "ts289810",
    "typ": "serie",
    "titel": "The Thief, His Wife and the Canoe",
@@ -912,6 +893,22 @@
    "tillagd": "2025-12-19"
   },
   {
+   "id": "ts65296",
+   "typ": "serie",
+   "titel": "The Inheritance",
+   "originaltitel": "The Inheritance",
+   "ar": 2023,
+   "beskrivning": "Tre syskon börjar nysta i sin fars oväntade död när de får reda på att de blivit arvlösa, och att allt kommer att gå till hans nya okända fru.",
+   "bild": "https://images.justwatch.com/poster/308543655/s166/the-inheritance.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-inheritance",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 6.1,
+   "sasonger": 1,
+   "tillagd": "2025-11-29"
+  },
+  {
    "id": "ts291563",
    "typ": "serie",
    "titel": "Hope Street",
@@ -928,22 +925,6 @@
    "imdb": 6.7,
    "sasonger": 5,
    "tillagd": "2026-01-27"
-  },
-  {
-   "id": "ts65296",
-   "typ": "serie",
-   "titel": "The Inheritance",
-   "originaltitel": "The Inheritance",
-   "ar": 2023,
-   "beskrivning": "Tre syskon börjar nysta i sin fars oväntade död när de får reda på att de blivit arvlösa, och att allt kommer att gå till hans nya okända fru.",
-   "bild": "https://images.justwatch.com/poster/308543655/s166/the-inheritance.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-inheritance",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 6.1,
-   "sasonger": 1,
-   "tillagd": "2025-11-29"
   },
   {
    "id": "ts379480",
@@ -1015,6 +996,24 @@
    "tillagd": "2022-11-23"
   },
   {
+   "id": "ts39247",
+   "typ": "serie",
+   "titel": "The Murder Room",
+   "originaltitel": "The Murder Room",
+   "ar": 2005,
+   "beskrivning": "Kommissarie Dalgliesh utreder ett mordfall där en person hittats mördad på ett sätt som liknar ett historiskt brottsfall på ett museum.",
+   "bild": "https://images.justwatch.com/poster/191876692/s166/the-murder-room.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-murder-room",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.1,
+   "sasonger": 1,
+   "tillagd": "2026-09-25"
+  },
+  {
    "id": "ts261152",
    "typ": "serie",
    "titel": "Stonehouse",
@@ -1062,24 +1061,6 @@
    "imdb": 8,
    "sasonger": 1,
    "tillagd": "2025-03-26"
-  },
-  {
-   "id": "ts78418",
-   "typ": "serie",
-   "titel": "The Story of Only Fools and Horses",
-   "originaltitel": "The Story of Only Fools and Horses",
-   "ar": 2017,
-   "beskrivning": "In this definitive six-part UKTV Original, Gold explores every aspect of Britain's most loved sitcom, Only Fools and Horses. With exclusive access to the key cast members, including Sir David Jason and Nicholas Lyndhurst, the series gives rare insights into the show and what went on both on and off camera. The Story Of Only Fools and Horses reunites cast members, rebuilds some of the sets and features rare and previously unseen material.",
-   "bild": "https://images.justwatch.com/poster/203723488/s166/the-story-of-only-fools-and-horses.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-story-of-only-fools-and-horses",
-   "genrer": [
-    "cmy",
-    "doc",
-    "eur"
-   ],
-   "imdb": 8.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "ts360841",

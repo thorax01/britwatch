@@ -1,6 +1,24 @@
 {
- "uppdaterad": "2026-12-01T22:48Z",
+ "uppdaterad": "2026-12-03T03:57Z",
  "titlar": [
+  {
+   "id": "ts379172",
+   "typ": "serie",
+   "titel": "Blue Lights",
+   "originaltitel": "Blue Lights",
+   "ar": 2023,
+   "beskrivning": "I Blue Lights får vi följa tre nyutbildade rekryter och deras äldre kollegor på polisstationen Blackthorn Street i Belfast. Grace Ellis är en före detta socialsekreterare som valt att byta bana men är tveksam till om hon fattat rätt beslut. Tillsammans med Annie Conlon och Tommy Foster kämpar hon för att hantera den press som yrket innebär.",
+   "bild": "https://images.justwatch.com/poster/355081093/s166/blue-lights.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/blue-lights",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.2,
+   "sasonger": 4,
+   "tillagd": "2026-12-02"
+  },
   {
    "id": "ts418689",
    "typ": "serie",
@@ -19,24 +37,6 @@
    "imdb": 8.1,
    "sasonger": 2,
    "tillagd": "2026-01-06"
-  },
-  {
-   "id": "ts379172",
-   "typ": "serie",
-   "titel": "Blue Lights",
-   "originaltitel": "Blue Lights",
-   "ar": 2023,
-   "beskrivning": "I Blue Lights får vi följa tre nyutbildade rekryter och deras äldre kollegor på polisstationen Blackthorn Street i Belfast. Grace Ellis är en före detta socialsekreterare som valt att byta bana men är tveksam till om hon fattat rätt beslut. Tillsammans med Annie Conlon och Tommy Foster kämpar hon för att hantera den press som yrket innebär.",
-   "bild": "https://images.justwatch.com/poster/355081093/s166/blue-lights.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/blue-lights",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.2,
-   "sasonger": 4,
-   "tillagd": "2025-11-19"
   },
   {
    "id": "ts67396",
@@ -110,22 +110,41 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts305546",
+   "id": "ts21447",
    "typ": "serie",
-   "titel": "Signora Volpe",
-   "originaltitel": "Signora Volpe",
-   "ar": 2022,
-   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
-   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
+   "titel": "Luther",
+   "originaltitel": "Luther",
+   "ar": 2010,
+   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
+   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/luther",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2024-01-17"
+  },
+  {
+   "id": "ts439006",
+   "typ": "serie",
+   "titel": "Reunion",
+   "originaltitel": "Reunion",
+   "ar": 2025,
+   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
+   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
    "genrer": [
     "crm",
     "drm",
     "trl"
    ],
-   "imdb": 7.2,
-   "sasonger": 3,
-   "tillagd": "2026-10-27"
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2026-10-13"
   },
   {
    "id": "ts32526",
@@ -146,23 +165,22 @@
    "tillagd": "2026-06-17"
   },
   {
-   "id": "ts21447",
+   "id": "ts305546",
    "typ": "serie",
-   "titel": "Luther",
-   "originaltitel": "Luther",
-   "ar": 2010,
-   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
-   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/luther",
+   "titel": "Signora Volpe",
+   "originaltitel": "Signora Volpe",
+   "ar": 2022,
+   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
+   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
    "genrer": [
     "crm",
     "drm",
-    "trl",
-    "eur"
+    "trl"
    ],
-   "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2024-01-17"
+   "imdb": 7.2,
+   "sasonger": 3,
+   "tillagd": "2026-10-27"
   },
   {
    "id": "ts10018",
@@ -197,24 +215,6 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
-  },
-  {
-   "id": "ts439006",
-   "typ": "serie",
-   "titel": "Reunion",
-   "originaltitel": "Reunion",
-   "ar": 2025,
-   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
-   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2026-10-13"
   },
   {
    "id": "ts450529",
@@ -271,6 +271,23 @@
    "tillagd": "2024-01-11"
   },
   {
+   "id": "ts4618",
+   "typ": "serie",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
+  },
+  {
    "id": "ts18877",
    "typ": "serie",
    "titel": "'Allå, 'allå, 'emliga armén",
@@ -289,23 +306,6 @@
    "tillagd": "2026-11-25"
   },
   {
-   "id": "ts4618",
-   "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
-  },
-  {
    "id": "ts414531",
    "typ": "serie",
    "titel": "After the Flood",
@@ -321,6 +321,23 @@
    "imdb": 6.6,
    "sasonger": 2,
    "tillagd": "2026-08-25"
+  },
+  {
+   "id": "ts286379",
+   "typ": "serie",
+   "titel": "Grace",
+   "originaltitel": "Grace",
+   "ar": 2021,
+   "beskrivning": "John Simm i huvudrollen som kriminalintendent Roy Grace, i en kriminaldramaserie baserad på Peter James bästsäljande böcker.",
+   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 6,
+   "tillagd": "2026-08-12"
   },
   {
    "id": "ts22228",
@@ -342,42 +359,6 @@
    "tillagd": "2024-08-14"
   },
   {
-   "id": "ts11564",
-   "typ": "serie",
-   "titel": "Mord i Paradiset",
-   "originaltitel": "Death in Paradise",
-   "ar": 2011,
-   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
-   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
-   "genrer": [
-    "cmy",
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.8,
-   "sasonger": 15,
-   "tillagd": "2026-04-15"
-  },
-  {
-   "id": "ts286379",
-   "typ": "serie",
-   "titel": "Grace",
-   "originaltitel": "Grace",
-   "ar": 2021,
-   "beskrivning": "John Simm i huvudrollen som kriminalintendent Roy Grace, i en kriminaldramaserie baserad på Peter James bästsäljande böcker.",
-   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 6,
-   "tillagd": "2026-08-12"
-  },
-  {
    "id": "ts20528",
    "typ": "serie",
    "titel": "Ett fall för Vera",
@@ -395,6 +376,44 @@
    "imdb": 8.2,
    "sasonger": 14,
    "tillagd": "2026-03-02"
+  },
+  {
+   "id": "ts36929",
+   "typ": "serie",
+   "titel": "Saknad, aldrig glömd",
+   "originaltitel": "Unforgotten",
+   "ar": 2015,
+   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
+   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 7,
+   "tillagd": "2026-05-06"
+  },
+  {
+   "id": "ts11564",
+   "typ": "serie",
+   "titel": "Mord i Paradiset",
+   "originaltitel": "Death in Paradise",
+   "ar": 2011,
+   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
+   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.8,
+   "sasonger": 15,
+   "tillagd": "2026-04-15"
   },
   {
    "id": "ts526671",
@@ -435,25 +454,6 @@
    "tillagd": "2022-05-24"
   },
   {
-   "id": "ts36929",
-   "typ": "serie",
-   "titel": "Saknad, aldrig glömd",
-   "originaltitel": "Unforgotten",
-   "ar": 2015,
-   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
-   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 8.4,
-   "sasonger": 7,
-   "tillagd": "2026-05-06"
-  },
-  {
    "id": "ts258950",
    "typ": "serie",
    "titel": "Dödligt kapitel",
@@ -487,6 +487,23 @@
    "imdb": 7.9,
    "sasonger": 5,
    "tillagd": "2024-05-15"
+  },
+  {
+   "id": "ts357650",
+   "typ": "serie",
+   "titel": "Bortom paradiset",
+   "originaltitel": "Beyond Paradise",
+   "ar": 2023,
+   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
+   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 4,
+   "tillagd": "2026-05-20"
   },
   {
    "id": "ts440132",
@@ -542,23 +559,6 @@
    "imdb": 7,
    "sasonger": 1,
    "tillagd": "2025-08-28"
-  },
-  {
-   "id": "ts357650",
-   "typ": "serie",
-   "titel": "Bortom paradiset",
-   "originaltitel": "Beyond Paradise",
-   "ar": 2023,
-   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
-   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 4,
-   "tillagd": "2026-05-20"
   },
   {
    "id": "ts351780",
@@ -646,23 +646,6 @@
    "tillagd": "2025-04-15"
   },
   {
-   "id": "ts21686",
-   "typ": "serie",
-   "titel": "Ett herrans liv",
-   "originaltitel": "The Vicar of Dibley",
-   "ar": 1994,
-   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
-   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8,
-   "sasonger": 5,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts261229",
    "typ": "serie",
    "titel": "The Cleaner",
@@ -680,22 +663,21 @@
    "tillagd": "2025-02-19"
   },
   {
-   "id": "ts446708",
+   "id": "ts21686",
    "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "titel": "Ett herrans liv",
+   "originaltitel": "The Vicar of Dibley",
+   "ar": 1994,
+   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
+   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
    "genrer": [
-    "crm",
-    "drm",
-    "trl"
+    "cmy",
+    "eur"
    ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
+   "imdb": 8,
+   "sasonger": 5,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts472788",
@@ -714,6 +696,24 @@
    "imdb": 5.7,
    "sasonger": 1,
    "tillagd": "2026-02-16"
+  },
+  {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts43416",
@@ -996,6 +996,23 @@
    "tillagd": "2022-11-23"
   },
   {
+   "id": "ts261152",
+   "typ": "serie",
+   "titel": "Stonehouse",
+   "originaltitel": "Stonehouse",
+   "ar": 2023,
+   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
+   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
+   "genrer": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": 6.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "ts39247",
    "typ": "serie",
    "titel": "The Murder Room",
@@ -1012,23 +1029,6 @@
    "imdb": 7.1,
    "sasonger": 1,
    "tillagd": "2026-09-25"
-  },
-  {
-   "id": "ts261152",
-   "typ": "serie",
-   "titel": "Stonehouse",
-   "originaltitel": "Stonehouse",
-   "ar": 2023,
-   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
-   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
-   "genrer": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": 6.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "ts277413",

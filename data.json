@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T05:20Z",
+ "uppdaterad": "2026-12-05T13:28Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -57,6 +57,25 @@
    "tillagd": "2026-09-15"
   },
   {
+   "id": "ts27630",
+   "typ": "serie",
+   "titel": "Line of Duty",
+   "originaltitel": "Line of Duty",
+   "ar": 2012,
+   "beskrivning": "Steve Arnott leder enheten AC-12 vars uppdrag är att bekämpa korruption inom den brittiska poliskåren.",
+   "bild": "https://images.justwatch.com/poster/139146765/s166/line-of-duty.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/line-of-duty",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.7,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "ts18844",
    "typ": "serie",
    "titel": "Pang i bygget",
@@ -91,23 +110,22 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts27630",
+   "id": "ts32526",
    "typ": "serie",
-   "titel": "Line of Duty",
-   "originaltitel": "Line of Duty",
-   "ar": 2012,
-   "beskrivning": "Steve Arnott leder enheten AC-12 vars uppdrag är att bekämpa korruption inom den brittiska poliskåren.",
-   "bild": "https://images.justwatch.com/poster/139146765/s166/line-of-duty.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/line-of-duty",
+   "titel": "Shetland",
+   "originaltitel": "Shetland",
+   "ar": 2013,
+   "beskrivning": "Kriminalkommissarie Jimmy Perez löser mordgåtor på öarna som ligger på gränsen mellan Nordsjön och Atlanten.",
+   "bild": "https://images.justwatch.com/poster/255377932/s166/shetland.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/shetland",
    "genrer": [
     "crm",
     "drm",
-    "trl",
-    "eur"
+    "trl"
    ],
-   "imdb": 8.7,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
+   "imdb": 8.3,
+   "sasonger": 11,
+   "tillagd": "2026-06-17"
   },
   {
    "id": "ts439006",
@@ -128,24 +146,6 @@
    "tillagd": "2026-10-13"
   },
   {
-   "id": "ts32526",
-   "typ": "serie",
-   "titel": "Shetland",
-   "originaltitel": "Shetland",
-   "ar": 2013,
-   "beskrivning": "Kriminalkommissarie Jimmy Perez löser mordgåtor på öarna som ligger på gränsen mellan Nordsjön och Atlanten.",
-   "bild": "https://images.justwatch.com/poster/255377932/s166/shetland.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/shetland",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.3,
-   "sasonger": 11,
-   "tillagd": "2026-06-17"
-  },
-  {
    "id": "ts305546",
    "typ": "serie",
    "titel": "Signora Volpe",
@@ -162,25 +162,6 @@
    "imdb": 7.2,
    "sasonger": 3,
    "tillagd": "2026-10-27"
-  },
-  {
-   "id": "ts21447",
-   "typ": "serie",
-   "titel": "Luther",
-   "originaltitel": "Luther",
-   "ar": 2010,
-   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
-   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/luther",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2024-01-17"
   },
   {
    "id": "ts10018",
@@ -215,6 +196,25 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
+  },
+  {
+   "id": "ts21447",
+   "typ": "serie",
+   "titel": "Luther",
+   "originaltitel": "Luther",
+   "ar": 2010,
+   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
+   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/luther",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2024-01-17"
   },
   {
    "id": "ts450529",
@@ -252,24 +252,6 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts20116",
-   "typ": "serie",
-   "titel": "Happy Valley",
-   "originaltitel": "Happy Valley",
-   "ar": 2014,
-   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
-   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.5,
-   "sasonger": 3,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts21621",
    "typ": "serie",
    "titel": "The Office",
@@ -288,22 +270,22 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts18877",
+   "id": "ts20116",
    "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "titel": "Happy Valley",
+   "originaltitel": "Happy Valley",
+   "ar": 2014,
+   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
+   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
    "genrer": [
-    "cmy",
-    "hst",
-    "war"
+    "crm",
+    "drm",
+    "trl"
    ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
+   "imdb": 8.5,
+   "sasonger": 3,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts4618",
@@ -323,22 +305,22 @@
    "tillagd": "2026-07-15"
   },
   {
-   "id": "ts258950",
+   "id": "ts18877",
    "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
    "genrer": [
-    "crm",
-    "drm",
-    "fml"
+    "cmy",
+    "hst",
+    "war"
    ],
-   "imdb": 7.5,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
+   "imdb": 8.4,
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
   },
   {
    "id": "ts414531",
@@ -377,23 +359,23 @@
    "tillagd": "2024-08-14"
   },
   {
-   "id": "ts11564",
+   "id": "ts36929",
    "typ": "serie",
-   "titel": "Mord i Paradiset",
-   "originaltitel": "Death in Paradise",
-   "ar": 2011,
-   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
-   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
+   "titel": "Saknad, aldrig glömd",
+   "originaltitel": "Unforgotten",
+   "ar": 2015,
+   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
+   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
    "genrer": [
-    "cmy",
     "crm",
     "drm",
-    "trl"
+    "trl",
+    "eur"
    ],
-   "imdb": 7.8,
-   "sasonger": 15,
-   "tillagd": "2026-04-15"
+   "imdb": 8.4,
+   "sasonger": 7,
+   "tillagd": "2026-05-06"
   },
   {
    "id": "ts20528",
@@ -415,23 +397,23 @@
    "tillagd": "2026-03-02"
   },
   {
-   "id": "ts36929",
+   "id": "ts11564",
    "typ": "serie",
-   "titel": "Saknad, aldrig glömd",
-   "originaltitel": "Unforgotten",
-   "ar": 2015,
-   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
-   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "titel": "Mord i Paradiset",
+   "originaltitel": "Death in Paradise",
+   "ar": 2011,
+   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
+   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
    "genrer": [
+    "cmy",
     "crm",
     "drm",
-    "trl",
-    "eur"
+    "trl"
    ],
-   "imdb": 8.4,
-   "sasonger": 7,
-   "tillagd": "2026-05-06"
+   "imdb": 7.8,
+   "sasonger": 15,
+   "tillagd": "2026-04-15"
   },
   {
    "id": "ts526671",
@@ -470,6 +452,24 @@
    "imdb": 8.6,
    "sasonger": 13,
    "tillagd": "2022-05-24"
+  },
+  {
+   "id": "ts258950",
+   "typ": "serie",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "genrer": [
+    "crm",
+    "drm",
+    "fml"
+   ],
+   "imdb": 7.5,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
   },
   {
    "id": "ts21839",
@@ -858,23 +858,6 @@
    "tillagd": "2024-12-18"
   },
   {
-   "id": "ts289810",
-   "typ": "serie",
-   "titel": "The Thief, His Wife and the Canoe",
-   "originaltitel": "The Thief, His Wife and the Canoe",
-   "ar": 2022,
-   "beskrivning": "År 2002 paddlade fångvaktaren John Darwin ut på sjön och fejkade sin egen död för att få ut försäkringspengarna. Till hjälp hade han sin fru.",
-   "bild": "https://images.justwatch.com/poster/272395829/s166/the-thief-his-wife-and-the-canoe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-thief-his-wife-and-the-canoe",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.2,
-   "sasonger": 1,
-   "tillagd": "2022-08-23"
-  },
-  {
    "id": "ts379480",
    "typ": "serie",
    "titel": "Payback",
@@ -891,6 +874,23 @@
    "imdb": 7.3,
    "sasonger": 1,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts289810",
+   "typ": "serie",
+   "titel": "The Thief, His Wife and the Canoe",
+   "originaltitel": "The Thief, His Wife and the Canoe",
+   "ar": 2022,
+   "beskrivning": "År 2002 paddlade fångvaktaren John Darwin ut på sjön och fejkade sin egen död för att få ut försäkringspengarna. Till hjälp hade han sin fru.",
+   "bild": "https://images.justwatch.com/poster/272395829/s166/the-thief-his-wife-and-the-canoe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-thief-his-wife-and-the-canoe",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.2,
+   "sasonger": 1,
+   "tillagd": "2022-08-23"
   },
   {
    "id": "tm172999",

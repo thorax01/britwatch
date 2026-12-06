@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T13:28Z",
+ "uppdaterad": "2026-12-06T13:40Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -31,8 +31,7 @@
    "genrer": [
     "cmy",
     "crm",
-    "drm",
-    "trl"
+    "drm"
    ],
    "imdb": 8.1,
    "sasonger": 2,
@@ -76,6 +75,23 @@
    "tillagd": "2024-01-11"
   },
   {
+   "id": "ts22171",
+   "typ": "serie",
+   "titel": "Stolthet och fördom",
+   "originaltitel": "Pride and Prejudice",
+   "ar": 1995,
+   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
+   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
+   "genrer": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 8.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "ts18844",
    "typ": "serie",
    "titel": "Pang i bygget",
@@ -93,21 +109,22 @@
    "tillagd": "2026-11-09"
   },
   {
-   "id": "ts22171",
+   "id": "ts305546",
    "typ": "serie",
-   "titel": "Stolthet och fördom",
-   "originaltitel": "Pride and Prejudice",
-   "ar": 1995,
-   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
-   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
+   "titel": "Signora Volpe",
+   "originaltitel": "Signora Volpe",
+   "ar": 2022,
+   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
+   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
    "genrer": [
+    "crm",
     "drm",
-    "rma"
+    "trl"
    ],
-   "imdb": 8.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
+   "imdb": 7.2,
+   "sasonger": 3,
+   "tillagd": "2026-10-27"
   },
   {
    "id": "ts32526",
@@ -146,24 +163,6 @@
    "tillagd": "2026-10-13"
   },
   {
-   "id": "ts305546",
-   "typ": "serie",
-   "titel": "Signora Volpe",
-   "originaltitel": "Signora Volpe",
-   "ar": 2022,
-   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
-   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.2,
-   "sasonger": 3,
-   "tillagd": "2026-10-27"
-  },
-  {
    "id": "ts10018",
    "typ": "serie",
    "titel": "Svarte Orm",
@@ -179,23 +178,6 @@
    "imdb": 8,
    "sasonger": 4,
    "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts8175",
-   "typ": "serie",
-   "titel": "Barnmorskan i East End",
-   "originaltitel": "Call the Midwife",
-   "ar": 2012,
-   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
-   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
-   "genrer": [
-    "drm",
-    "hst"
-   ],
-   "imdb": 8.6,
-   "sasonger": 15,
-   "tillagd": "2026-01-20"
   },
   {
    "id": "ts21447",
@@ -252,22 +234,21 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts21621",
+   "id": "ts8175",
    "typ": "serie",
-   "titel": "The Office",
-   "originaltitel": "The Office",
-   "ar": 2001,
-   "beskrivning": "David är en pompös chef som tror han är den roligaste, mest populära mannen i världen. Pedanten Gareth håller med honom. De har båda fel. Tim är populär och rolig men det är om honom det skämtas om. Han är fast i kontorets lilla värld - en värld han hatar, förutom receptionisten Dawn. Ska Tim fly? Ska Dawn välja rätt man? Och kommer David ångra att han släppte in ett filmbolag på kontoret? ",
-   "bild": "https://images.justwatch.com/poster/333102009/s166/the-office-2001.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-office-2001",
+   "titel": "Barnmorskan i East End",
+   "originaltitel": "Call the Midwife",
+   "ar": 2012,
+   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
+   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
    "genrer": [
-    "cmy",
     "drm",
-    "eur"
+    "hst"
    ],
-   "imdb": 8.5,
-   "sasonger": 3,
-   "tillagd": "2024-01-11"
+   "imdb": 8.6,
+   "sasonger": 15,
+   "tillagd": "2026-01-20"
   },
   {
    "id": "ts20116",
@@ -288,23 +269,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts4618",
-   "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
-  },
-  {
    "id": "ts18877",
    "typ": "serie",
    "titel": "'Allå, 'allå, 'emliga armén",
@@ -321,6 +285,24 @@
    "imdb": 8.4,
    "sasonger": 9,
    "tillagd": "2026-11-25"
+  },
+  {
+   "id": "ts21621",
+   "typ": "serie",
+   "titel": "The Office",
+   "originaltitel": "The Office",
+   "ar": 2001,
+   "beskrivning": "David är en pompös chef som tror han är den roligaste, mest populära mannen i världen. Pedanten Gareth håller med honom. De har båda fel. Tim är populär och rolig men det är om honom det skämtas om. Han är fast i kontorets lilla värld - en värld han hatar, förutom receptionisten Dawn. Ska Tim fly? Ska Dawn välja rätt man? Och kommer David ångra att han släppte in ett filmbolag på kontoret? ",
+   "bild": "https://images.justwatch.com/poster/333102009/s166/the-office-2001.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-office-2001",
+   "genrer": [
+    "cmy",
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.5,
+   "sasonger": 3,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts414531",
@@ -340,23 +322,22 @@
    "tillagd": "2026-08-25"
   },
   {
-   "id": "ts22228",
+   "id": "ts258950",
    "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
    "genrer": [
     "crm",
     "drm",
-    "trl",
-    "eur"
+    "fml"
    ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
+   "imdb": 7.5,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
   },
   {
    "id": "ts36929",
@@ -376,6 +357,25 @@
    "imdb": 8.4,
    "sasonger": 7,
    "tillagd": "2026-05-06"
+  },
+  {
+   "id": "ts22228",
+   "typ": "serie",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
   },
   {
    "id": "ts20528",
@@ -454,22 +454,39 @@
    "tillagd": "2022-05-24"
   },
   {
-   "id": "ts258950",
+   "id": "ts440132",
    "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "titel": "Death Valley",
+   "originaltitel": "Death Valley",
+   "ar": 2025,
+   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
+   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
+   "genrer": [
+    "cmy",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.1,
+   "sasonger": 2,
+   "tillagd": "2026-07-31"
+  },
+  {
+   "id": "ts4618",
+   "typ": "serie",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
    "genrer": [
     "crm",
-    "drm",
-    "fml"
+    "drm"
    ],
-   "imdb": 7.5,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
   },
   {
    "id": "ts21839",
@@ -504,24 +521,6 @@
    "imdb": 7.4,
    "sasonger": 4,
    "tillagd": "2026-05-20"
-  },
-  {
-   "id": "ts440132",
-   "typ": "serie",
-   "titel": "Death Valley",
-   "originaltitel": "Death Valley",
-   "ar": 2025,
-   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
-   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
-   "genrer": [
-    "cmy",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.1,
-   "sasonger": 2,
-   "tillagd": "2026-07-31"
   },
   {
    "id": "ts345331",
@@ -592,6 +591,25 @@
    "imdb": 8.2,
    "sasonger": 6,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts20228",
+   "typ": "serie",
+   "titel": "Den skyldige",
+   "originaltitel": "The Guilty",
+   "ar": 2013,
+   "beskrivning": "Lives are torn apart and relationships fractured forever when a young child goes missing. Five years later, DCI Maggie Brand leads a new investigation and puts at risk her own happy family life.",
+   "bild": "https://images.justwatch.com/poster/54573646/s166/den-skyldige.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/den-skyldige",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.7,
+   "sasonger": 1,
+   "tillagd": "2026-11-05"
   },
   {
    "id": "ts492740",
@@ -734,25 +752,6 @@
    "tillagd": "2026-08-21"
   },
   {
-   "id": "ts20228",
-   "typ": "serie",
-   "titel": "Den skyldige",
-   "originaltitel": "The Guilty",
-   "ar": 2013,
-   "beskrivning": "Lives are torn apart and relationships fractured forever when a young child goes missing. Five years later, DCI Maggie Brand leads a new investigation and puts at risk her own happy family life.",
-   "bild": "https://images.justwatch.com/poster/54573646/s166/den-skyldige.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/den-skyldige",
-   "genrer": [
-    "cmy",
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.7,
-   "sasonger": 1,
-   "tillagd": "2026-11-05"
-  },
-  {
    "id": "ts362915",
    "typ": "serie",
    "titel": "Archie",
@@ -858,22 +857,20 @@
    "tillagd": "2024-12-18"
   },
   {
-   "id": "ts379480",
+   "id": "ts101645",
    "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "titel": "Visselblåsaren - En läkares kamp",
+   "originaltitel": "Breathtaking",
+   "ar": 2024,
+   "beskrivning": "Abbey Henderson är en effektiv, kompetent och passionerad akutläkare. När covid-19-pandemin startar tvingas hon och hennes kollegor ställa om och fatta snabba, svåra beslut för att rädda liv. Utan tillräckliga tester, ordentliga skyddskläder och med oklara riktlinjer från ledningen ökar pressen än mer.",
+   "bild": "https://images.justwatch.com/poster/320620043/s166/breathtaking.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/breathtaking",
    "genrer": [
-    "crm",
-    "drm",
-    "trl"
+    "drm"
    ],
-   "imdb": 7.3,
+   "imdb": 7.6,
    "sasonger": 1,
-   "tillagd": "2024-01-11"
+   "tillagd": "2025-08-20"
   },
   {
    "id": "ts289810",
@@ -891,6 +888,24 @@
    "imdb": 7.2,
    "sasonger": 1,
    "tillagd": "2022-08-23"
+  },
+  {
+   "id": "ts379480",
+   "typ": "serie",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "tm172999",
@@ -960,22 +975,6 @@
    "imdb": 6.1,
    "sasonger": 1,
    "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts101645",
-   "typ": "serie",
-   "titel": "Visselblåsaren - En läkares kamp",
-   "originaltitel": "Breathtaking",
-   "ar": 2024,
-   "beskrivning": "Abbey Henderson är en effektiv, kompetent och passionerad akutläkare. När covid-19-pandemin startar tvingas hon och hennes kollegor ställa om och fatta snabba, svåra beslut för att rädda liv. Utan tillräckliga tester, ordentliga skyddskläder och med oklara riktlinjer från ledningen ökar pressen än mer.",
-   "bild": "https://images.justwatch.com/poster/320620043/s166/breathtaking.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/breathtaking",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 7.6,
-   "sasonger": 1,
-   "tillagd": "2025-08-20"
   },
   {
    "id": "ts328236",

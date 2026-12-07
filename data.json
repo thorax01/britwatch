@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T13:40Z",
+ "uppdaterad": "2026-12-07T15:40Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -38,22 +38,21 @@
    "tillagd": "2026-01-06"
   },
   {
-   "id": "ts67396",
+   "id": "ts22171",
    "typ": "serie",
-   "titel": "Ghosts",
-   "originaltitel": "Ghosts",
-   "ar": 2019,
-   "beskrivning": "Alison och Mike tror inte sina öron när de får reda på att de fått ärva en vacker gammal herrgård på engelska landsbygden. Vad paret inte vet är att huset redan är bebott av ett gäng spöken som inte verkar speciellt förtjusta i nykomlingarna.",
-   "bild": "https://images.justwatch.com/poster/249686524/s166/ghosts.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/ghosts",
+   "titel": "Stolthet och fördom",
+   "originaltitel": "Pride and Prejudice",
+   "ar": 1995,
+   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
+   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
    "genrer": [
-    "cmy",
-    "fnt",
-    "scf"
+    "drm",
+    "rma"
    ],
-   "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2026-09-15"
+   "imdb": 8.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts27630",
@@ -75,21 +74,22 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts22171",
+   "id": "ts67396",
    "typ": "serie",
-   "titel": "Stolthet och fördom",
-   "originaltitel": "Pride and Prejudice",
-   "ar": 1995,
-   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
-   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
+   "titel": "Ghosts",
+   "originaltitel": "Ghosts",
+   "ar": 2019,
+   "beskrivning": "Alison och Mike tror inte sina öron när de får reda på att de fått ärva en vacker gammal herrgård på engelska landsbygden. Vad paret inte vet är att huset redan är bebott av ett gäng spöken som inte verkar speciellt förtjusta i nykomlingarna.",
+   "bild": "https://images.justwatch.com/poster/249686524/s166/ghosts.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/ghosts",
    "genrer": [
-    "drm",
-    "rma"
+    "cmy",
+    "fnt",
+    "scf"
    ],
-   "imdb": 8.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2026-09-15"
   },
   {
    "id": "ts18844",
@@ -251,24 +251,6 @@
    "tillagd": "2026-01-20"
   },
   {
-   "id": "ts20116",
-   "typ": "serie",
-   "titel": "Happy Valley",
-   "originaltitel": "Happy Valley",
-   "ar": 2014,
-   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
-   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.5,
-   "sasonger": 3,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts18877",
    "typ": "serie",
    "titel": "'Allå, 'allå, 'emliga armén",
@@ -285,6 +267,42 @@
    "imdb": 8.4,
    "sasonger": 9,
    "tillagd": "2026-11-25"
+  },
+  {
+   "id": "ts258950",
+   "typ": "serie",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "genrer": [
+    "crm",
+    "drm",
+    "fml"
+   ],
+   "imdb": 7.5,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
+  },
+  {
+   "id": "ts20116",
+   "typ": "serie",
+   "titel": "Happy Valley",
+   "originaltitel": "Happy Valley",
+   "ar": 2014,
+   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
+   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.5,
+   "sasonger": 3,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts21621",
@@ -320,24 +338,6 @@
    "imdb": 6.6,
    "sasonger": 2,
    "tillagd": "2026-08-25"
-  },
-  {
-   "id": "ts258950",
-   "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
-   "genrer": [
-    "crm",
-    "drm",
-    "fml"
-   ],
-   "imdb": 7.5,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
   },
   {
    "id": "ts36929",
@@ -389,12 +389,29 @@
    "genrer": [
     "crm",
     "drm",
-    "trl",
     "eur"
    ],
    "imdb": 8.2,
    "sasonger": 14,
    "tillagd": "2026-03-02"
+  },
+  {
+   "id": "ts2287",
+   "typ": "serie",
+   "titel": "Poirot",
+   "originaltitel": "Poirot",
+   "ar": 1989,
+   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
+   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.6,
+   "sasonger": 13,
+   "tillagd": "2022-05-24"
   },
   {
    "id": "ts11564",
@@ -434,42 +451,6 @@
    "imdb": 6.4,
    "sasonger": 1,
    "tillagd": "2026-09-29"
-  },
-  {
-   "id": "ts2287",
-   "typ": "serie",
-   "titel": "Poirot",
-   "originaltitel": "Poirot",
-   "ar": 1989,
-   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
-   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.6,
-   "sasonger": 13,
-   "tillagd": "2022-05-24"
-  },
-  {
-   "id": "ts440132",
-   "typ": "serie",
-   "titel": "Death Valley",
-   "originaltitel": "Death Valley",
-   "ar": 2025,
-   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
-   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
-   "genrer": [
-    "cmy",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.1,
-   "sasonger": 2,
-   "tillagd": "2026-07-31"
   },
   {
    "id": "ts4618",
@@ -523,6 +504,24 @@
    "tillagd": "2026-05-20"
   },
   {
+   "id": "ts440132",
+   "typ": "serie",
+   "titel": "Death Valley",
+   "originaltitel": "Death Valley",
+   "ar": 2025,
+   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
+   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
+   "genrer": [
+    "cmy",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.1,
+   "sasonger": 2,
+   "tillagd": "2026-07-31"
+  },
+  {
    "id": "ts345331",
    "typ": "serie",
    "titel": "Passenger",
@@ -560,6 +559,23 @@
    "tillagd": "2025-08-28"
   },
   {
+   "id": "ts321801",
+   "typ": "serie",
+   "titel": "Sherwood",
+   "originaltitel": "Sherwood",
+   "ar": 2022,
+   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
+   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 3,
+   "tillagd": "2025-04-15"
+  },
+  {
    "id": "ts351780",
    "typ": "serie",
    "titel": "The Light in the Hall",
@@ -574,6 +590,22 @@
    "imdb": null,
    "sasonger": 2,
    "tillagd": "2025-09-10"
+  },
+  {
+   "id": "ts492740",
+   "typ": "serie",
+   "titel": "The Lady",
+   "originaltitel": "The Lady",
+   "ar": 2026,
+   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
+   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 6.6,
+   "sasonger": 1,
+   "tillagd": "2026-02-23"
   },
   {
    "id": "ts5804",
@@ -612,22 +644,6 @@
    "tillagd": "2026-11-05"
   },
   {
-   "id": "ts492740",
-   "typ": "serie",
-   "titel": "The Lady",
-   "originaltitel": "The Lady",
-   "ar": 2026,
-   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
-   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 6.5,
-   "sasonger": 1,
-   "tillagd": "2026-02-23"
-  },
-  {
    "id": "ts311095",
    "typ": "serie",
    "titel": "Sister Boniface Mysteries",
@@ -645,23 +661,6 @@
    "imdb": 7.2,
    "sasonger": 4,
    "tillagd": "2026-11-05"
-  },
-  {
-   "id": "ts321801",
-   "typ": "serie",
-   "titel": "Sherwood",
-   "originaltitel": "Sherwood",
-   "ar": 2022,
-   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
-   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 3,
-   "tillagd": "2025-04-15"
   },
   {
    "id": "ts261229",
@@ -786,6 +785,24 @@
    "tillagd": "2000-07-14"
   },
   {
+   "id": "ts379480",
+   "typ": "serie",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "tm60828",
    "typ": "film",
    "titel": "The Best of Men",
@@ -888,24 +905,6 @@
    "imdb": 7.2,
    "sasonger": 1,
    "tillagd": "2022-08-23"
-  },
-  {
-   "id": "ts379480",
-   "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "tm172999",

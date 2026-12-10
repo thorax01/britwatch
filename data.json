@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T18:00Z",
+ "uppdaterad": "2026-12-10T19:51Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -17,7 +17,24 @@
    ],
    "imdb": 8.2,
    "sasonger": 4,
-   "tillagd": "2026-12-02"
+   "tillagd": "2026-12-10"
+  },
+  {
+   "id": "ts22171",
+   "typ": "serie",
+   "titel": "Stolthet och fördom",
+   "originaltitel": "Pride and Prejudice",
+   "ar": 1995,
+   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
+   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
+   "genrer": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 8.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts27630",
@@ -36,23 +53,6 @@
    ],
    "imdb": 8.7,
    "sasonger": 6,
-   "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts22171",
-   "typ": "serie",
-   "titel": "Stolthet och fördom",
-   "originaltitel": "Pride and Prejudice",
-   "ar": 1995,
-   "beskrivning": "TV-serie efter Jane Austens berömda roman. När den välsituerade Mr Darcy flyttar in i grannhuset blir uppståndelsen stor hos familjen Bennett. Mrs Bennett är övertygad om att någon av hennes fem döttrar kommer att vinna den unge aristokratens hjärta.",
-   "bild": "https://images.justwatch.com/poster/293872136/s166/stolthet-och-fordom.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stolthet-och-fordom",
-   "genrer": [
-    "drm",
-    "rma"
-   ],
-   "imdb": 8.8,
-   "sasonger": 1,
    "tillagd": "2024-01-11"
   },
   {
@@ -197,24 +197,6 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts258950",
-   "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
-   "genrer": [
-    "crm",
-    "drm",
-    "fml"
-   ],
-   "imdb": 7.5,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
-  },
-  {
    "id": "ts18877",
    "typ": "serie",
    "titel": "'Allå, 'allå, 'emliga armén",
@@ -231,6 +213,24 @@
    "imdb": 8.4,
    "sasonger": 9,
    "tillagd": "2026-11-25"
+  },
+  {
+   "id": "ts21621",
+   "typ": "serie",
+   "titel": "The Office",
+   "originaltitel": "The Office",
+   "ar": 2001,
+   "beskrivning": "David är en pompös chef som tror han är den roligaste, mest populära mannen i världen. Pedanten Gareth håller med honom. De har båda fel. Tim är populär och rolig men det är om honom det skämtas om. Han är fast i kontorets lilla värld - en värld han hatar, förutom receptionisten Dawn. Ska Tim fly? Ska Dawn välja rätt man? Och kommer David ångra att han släppte in ett filmbolag på kontoret? ",
+   "bild": "https://images.justwatch.com/poster/333102009/s166/the-office-2001.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-office-2001",
+   "genrer": [
+    "cmy",
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.5,
+   "sasonger": 3,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts21447",
@@ -252,6 +252,24 @@
    "tillagd": "2024-01-17"
   },
   {
+   "id": "ts258950",
+   "typ": "serie",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "genrer": [
+    "crm",
+    "drm",
+    "fml"
+   ],
+   "imdb": 7.6,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
+  },
+  {
    "id": "ts8175",
    "typ": "serie",
    "titel": "Barnmorskan i East End",
@@ -267,24 +285,6 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
-  },
-  {
-   "id": "ts21621",
-   "typ": "serie",
-   "titel": "The Office",
-   "originaltitel": "The Office",
-   "ar": 2001,
-   "beskrivning": "David är en pompös chef som tror han är den roligaste, mest populära mannen i världen. Pedanten Gareth håller med honom. De har båda fel. Tim är populär och rolig men det är om honom det skämtas om. Han är fast i kontorets lilla värld - en värld han hatar, förutom receptionisten Dawn. Ska Tim fly? Ska Dawn välja rätt man? Och kommer David ångra att han släppte in ett filmbolag på kontoret? ",
-   "bild": "https://images.justwatch.com/poster/333102009/s166/the-office-2001.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-office-2001",
-   "genrer": [
-    "cmy",
-    "drm",
-    "eur"
-   ],
-   "imdb": 8.5,
-   "sasonger": 3,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "ts20116",
@@ -324,25 +324,6 @@
    "tillagd": "2026-05-06"
   },
   {
-   "id": "ts22228",
-   "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
-  },
-  {
    "id": "ts11564",
    "typ": "serie",
    "titel": "Mord i Paradiset",
@@ -360,6 +341,25 @@
    "imdb": 7.8,
    "sasonger": 15,
    "tillagd": "2026-04-15"
+  },
+  {
+   "id": "ts22228",
+   "typ": "serie",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
   },
   {
    "id": "ts2287",
@@ -453,6 +453,22 @@
    "tillagd": "2026-10-06"
   },
   {
+   "id": "ts492740",
+   "typ": "serie",
+   "titel": "The Lady",
+   "originaltitel": "The Lady",
+   "ar": 2026,
+   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
+   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 6.6,
+   "sasonger": 1,
+   "tillagd": "2026-02-23"
+  },
+  {
    "id": "ts414531",
    "typ": "serie",
    "titel": "After the Flood",
@@ -463,6 +479,7 @@
    "lank": "https://www.justwatch.com/se/tv-serie/after-the-flood",
    "genrer": [
     "crm",
+    "drm",
     "trl"
    ],
    "imdb": 6.6,
@@ -522,6 +539,24 @@
    "tillagd": "2026-07-31"
   },
   {
+   "id": "ts441490",
+   "typ": "serie",
+   "titel": "Lynley",
+   "originaltitel": "Lynley",
+   "ar": 2025,
+   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
+   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2025-08-28"
+  },
+  {
    "id": "ts345331",
    "typ": "serie",
    "titel": "Passenger",
@@ -541,41 +576,6 @@
    "tillagd": "2024-11-01"
   },
   {
-   "id": "ts441490",
-   "typ": "serie",
-   "titel": "Lynley",
-   "originaltitel": "Lynley",
-   "ar": 2025,
-   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
-   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2025-08-28"
-  },
-  {
-   "id": "ts5804",
-   "typ": "serie",
-   "titel": "Helt hysteriskt",
-   "originaltitel": "Absolutely Fabulous",
-   "ar": 1992,
-   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
-   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8.2,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts351780",
    "typ": "serie",
    "titel": "The Light in the Hall",
@@ -590,24 +590,6 @@
    "imdb": null,
    "sasonger": 2,
    "tillagd": "2025-09-10"
-  },
-  {
-   "id": "ts291563",
-   "typ": "serie",
-   "titel": "Hope Street",
-   "originaltitel": "Hope Street",
-   "ar": 2021,
-   "beskrivning": "Kriminaldrama om lokalpolisen och de hjälpsamma invånarna i kuststaden Port Devine på Nordirland.",
-   "bild": "https://images.justwatch.com/poster/257663275/s166/hope-street.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/hope-street",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.7,
-   "sasonger": 5,
-   "tillagd": "2026-01-27"
   },
   {
    "id": "ts321801",
@@ -627,20 +609,21 @@
    "tillagd": "2025-04-15"
   },
   {
-   "id": "ts492740",
+   "id": "ts5804",
    "typ": "serie",
-   "titel": "The Lady",
-   "originaltitel": "The Lady",
-   "ar": 2026,
-   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
-   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
+   "titel": "Helt hysteriskt",
+   "originaltitel": "Absolutely Fabulous",
+   "ar": 1992,
+   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
+   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
    "genrer": [
-    "drm"
+    "cmy",
+    "eur"
    ],
-   "imdb": 6.6,
-   "sasonger": 1,
-   "tillagd": "2026-02-23"
+   "imdb": 8.2,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts311095",
@@ -713,6 +696,24 @@
    "imdb": 8,
    "sasonger": 5,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts291563",
+   "typ": "serie",
+   "titel": "Hope Street",
+   "originaltitel": "Hope Street",
+   "ar": 2021,
+   "beskrivning": "Kriminaldrama om lokalpolisen och de hjälpsamma invånarna i kuststaden Port Devine på Nordirland.",
+   "bild": "https://images.justwatch.com/poster/257663275/s166/hope-street.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/hope-street",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.8,
+   "sasonger": 5,
+   "tillagd": "2026-01-27"
   },
   {
    "id": "ts472788",
@@ -907,24 +908,6 @@
    "tillagd": "2022-08-23"
   },
   {
-   "id": "tm172999",
-   "typ": "film",
-   "titel": "My Family and Other Animals",
-   "originaltitel": "My Family and Other Animals",
-   "ar": 2005,
-   "beskrivning": "Den något excentriska familjen Durrell lämnar 1930-talets England för soliga Korfu och för 10-årige Gerald blir det ett fantastiskt äventyr.",
-   "bild": "https://images.justwatch.com/poster/333997479/s166/my-family-and-other-animals.webp",
-   "lank": "https://www.justwatch.com/se/film/my-family-and-other-animals",
-   "genrer": [
-    "cmy",
-    "drm",
-    "fml"
-   ],
-   "imdb": 7.3,
-   "sasonger": null,
-   "tillagd": "2025-12-19"
-  },
-  {
    "id": "ts379480",
    "typ": "serie",
    "titel": "Payback",
@@ -976,6 +959,23 @@
    "tillagd": "2024-01-11"
   },
   {
+   "id": "ts261152",
+   "typ": "serie",
+   "titel": "Stonehouse",
+   "originaltitel": "Stonehouse",
+   "ar": 2023,
+   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
+   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
+   "genrer": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": 6.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "ts328236",
    "typ": "serie",
    "titel": "Crossfire",
@@ -992,23 +992,6 @@
    "imdb": 5.8,
    "sasonger": 1,
    "tillagd": "2022-11-23"
-  },
-  {
-   "id": "ts261152",
-   "typ": "serie",
-   "titel": "Stonehouse",
-   "originaltitel": "Stonehouse",
-   "ar": 2023,
-   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
-   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
-   "genrer": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": 6.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "ts39247",

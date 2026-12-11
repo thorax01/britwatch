@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T19:51Z",
+ "uppdaterad": "2026-12-11T21:01Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -163,23 +163,6 @@
    "tillagd": "2026-10-13"
   },
   {
-   "id": "ts10018",
-   "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts286379",
    "typ": "serie",
    "titel": "Grace",
@@ -197,22 +180,21 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts18877",
+   "id": "ts10018",
    "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
    "genrer": [
     "cmy",
-    "hst",
-    "war"
+    "eur"
    ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts21621",
@@ -233,23 +215,39 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts21447",
+   "id": "ts18877",
    "typ": "serie",
-   "titel": "Luther",
-   "originaltitel": "Luther",
-   "ar": 2010,
-   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
-   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/luther",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
    "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
+    "cmy",
+    "hst",
+    "war"
    ],
    "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2024-01-17"
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
+  },
+  {
+   "id": "ts8175",
+   "typ": "serie",
+   "titel": "Barnmorskan i East End",
+   "originaltitel": "Call the Midwife",
+   "ar": 2012,
+   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
+   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
+   "genrer": [
+    "drm",
+    "hst"
+   ],
+   "imdb": 8.6,
+   "sasonger": 15,
+   "tillagd": "2026-01-20"
   },
   {
    "id": "ts258950",
@@ -270,21 +268,23 @@
    "tillagd": "2026-09-29"
   },
   {
-   "id": "ts8175",
+   "id": "ts21447",
    "typ": "serie",
-   "titel": "Barnmorskan i East End",
-   "originaltitel": "Call the Midwife",
-   "ar": 2012,
-   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
-   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
+   "titel": "Luther",
+   "originaltitel": "Luther",
+   "ar": 2010,
+   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
+   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/luther",
    "genrer": [
+    "crm",
     "drm",
-    "hst"
+    "trl",
+    "eur"
    ],
-   "imdb": 8.6,
-   "sasonger": 15,
-   "tillagd": "2026-01-20"
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2024-01-17"
   },
   {
    "id": "ts20116",
@@ -418,23 +418,6 @@
    "tillagd": "2026-09-29"
   },
   {
-   "id": "ts4618",
-   "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
-  },
-  {
    "id": "ts450529",
    "typ": "serie",
    "titel": "Art Detectives",
@@ -451,22 +434,6 @@
    "imdb": 6.8,
    "sasonger": 2,
    "tillagd": "2026-10-06"
-  },
-  {
-   "id": "ts492740",
-   "typ": "serie",
-   "titel": "The Lady",
-   "originaltitel": "The Lady",
-   "ar": 2026,
-   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
-   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 6.6,
-   "sasonger": 1,
-   "tillagd": "2026-02-23"
   },
   {
    "id": "ts414531",
@@ -487,6 +454,23 @@
    "tillagd": "2026-08-25"
   },
   {
+   "id": "ts4618",
+   "typ": "serie",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
+  },
+  {
    "id": "ts21839",
    "typ": "serie",
    "titel": "Skenet bedrar",
@@ -502,6 +486,24 @@
    "imdb": 7.9,
    "sasonger": 5,
    "tillagd": "2024-05-15"
+  },
+  {
+   "id": "ts441490",
+   "typ": "serie",
+   "titel": "Lynley",
+   "originaltitel": "Lynley",
+   "ar": 2025,
+   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
+   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2025-08-28"
   },
   {
    "id": "ts357650",
@@ -539,24 +541,6 @@
    "tillagd": "2026-07-31"
   },
   {
-   "id": "ts441490",
-   "typ": "serie",
-   "titel": "Lynley",
-   "originaltitel": "Lynley",
-   "ar": 2025,
-   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
-   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2025-08-28"
-  },
-  {
    "id": "ts345331",
    "typ": "serie",
    "titel": "Passenger",
@@ -576,6 +560,39 @@
    "tillagd": "2024-11-01"
   },
   {
+   "id": "ts321801",
+   "typ": "serie",
+   "titel": "Sherwood",
+   "originaltitel": "Sherwood",
+   "ar": 2022,
+   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
+   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 3,
+   "tillagd": "2025-04-15"
+  },
+  {
+   "id": "ts492740",
+   "typ": "serie",
+   "titel": "The Lady",
+   "originaltitel": "The Lady",
+   "ar": 2026,
+   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
+   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 6.6,
+   "sasonger": 1,
+   "tillagd": "2026-02-23"
+  },
+  {
    "id": "ts351780",
    "typ": "serie",
    "titel": "The Light in the Hall",
@@ -592,21 +609,22 @@
    "tillagd": "2025-09-10"
   },
   {
-   "id": "ts321801",
+   "id": "ts379480",
    "typ": "serie",
-   "titel": "Sherwood",
-   "originaltitel": "Sherwood",
-   "ar": 2022,
-   "beskrivning": "När två människor dödas i ett industrisamhälle nära Sherwoodskogen öppnas gamla sår. Det är upp till lokala polischefen Ian St Claire och Londonpolisen Kevin Salisbury att lösa morden och skapa lugn i samhället. Serien bygger på verkliga händelser.",
-   "bild": "https://images.justwatch.com/poster/288158216/s166/sherwood-2022-0.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sherwood-2022-0",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
    "genrer": [
     "crm",
-    "drm"
+    "drm",
+    "trl"
    ],
-   "imdb": 7.4,
-   "sasonger": 3,
-   "tillagd": "2025-04-15"
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts5804",
@@ -626,25 +644,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts311095",
-   "typ": "serie",
-   "titel": "Sister Boniface Mysteries",
-   "originaltitel": "Sister Boniface Mysteries",
-   "ar": 2022,
-   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
-   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
-   "genrer": [
-    "cmy",
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.2,
-   "sasonger": 4,
-   "tillagd": "2026-11-05"
-  },
-  {
    "id": "ts20228",
    "typ": "serie",
    "titel": "Den skyldige",
@@ -661,6 +660,25 @@
    ],
    "imdb": 6.7,
    "sasonger": 1,
+   "tillagd": "2026-11-05"
+  },
+  {
+   "id": "ts311095",
+   "typ": "serie",
+   "titel": "Sister Boniface Mysteries",
+   "originaltitel": "Sister Boniface Mysteries",
+   "ar": 2022,
+   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
+   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.2,
+   "sasonger": 4,
    "tillagd": "2026-11-05"
   },
   {
@@ -908,24 +926,6 @@
    "tillagd": "2022-08-23"
   },
   {
-   "id": "ts379480",
-   "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts65296",
    "typ": "serie",
    "titel": "The Inheritance",
@@ -959,23 +959,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts261152",
-   "typ": "serie",
-   "titel": "Stonehouse",
-   "originaltitel": "Stonehouse",
-   "ar": 2023,
-   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
-   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
-   "genrer": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": 6.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts328236",
    "typ": "serie",
    "titel": "Crossfire",
@@ -992,6 +975,23 @@
    "imdb": 5.8,
    "sasonger": 1,
    "tillagd": "2022-11-23"
+  },
+  {
+   "id": "ts261152",
+   "typ": "serie",
+   "titel": "Stonehouse",
+   "originaltitel": "Stonehouse",
+   "ar": 2023,
+   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
+   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
+   "genrer": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": 6.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts39247",

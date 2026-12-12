@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T21:01Z",
+ "uppdaterad": "2026-12-12T19:47Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -74,6 +74,24 @@
    "tillagd": "2026-01-06"
   },
   {
+   "id": "ts305546",
+   "typ": "serie",
+   "titel": "Signora Volpe",
+   "originaltitel": "Signora Volpe",
+   "ar": 2022,
+   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
+   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.2,
+   "sasonger": 3,
+   "tillagd": "2026-10-27"
+  },
+  {
    "id": "ts67396",
    "typ": "serie",
    "titel": "Ghosts",
@@ -107,24 +125,6 @@
    "imdb": 8.8,
    "sasonger": 2,
    "tillagd": "2026-11-09"
-  },
-  {
-   "id": "ts305546",
-   "typ": "serie",
-   "titel": "Signora Volpe",
-   "originaltitel": "Signora Volpe",
-   "ar": 2022,
-   "beskrivning": "Den före detta MI6-agenten Sylvia Fox är på besök hos sin syster i Italien. Sylvia är trött på spionlivet och längtar efter lugn och ro, men hon befinner sig snart mitt uppe i nya mysterier. Hon måste använda alla sina färdigheter som agent för att avslöja de mörka hemligheter som den idylliska omgivningen bär på.",
-   "bild": "https://images.justwatch.com/poster/280860354/s166/signora-volpe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/signora-volpe",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.2,
-   "sasonger": 3,
-   "tillagd": "2026-10-27"
   },
   {
    "id": "ts32526",
@@ -163,21 +163,22 @@
    "tillagd": "2026-10-13"
   },
   {
-   "id": "ts286379",
+   "id": "ts18877",
    "typ": "serie",
-   "titel": "Grace",
-   "originaltitel": "Grace",
-   "ar": 2021,
-   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
-   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
    "genrer": [
-    "crm",
-    "drm"
+    "cmy",
+    "hst",
+    "war"
    ],
-   "imdb": 7.4,
-   "sasonger": 6,
-   "tillagd": "2026-08-12"
+   "imdb": 8.4,
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
   },
   {
    "id": "ts10018",
@@ -195,6 +196,24 @@
    "imdb": 8,
    "sasonger": 4,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts258950",
+   "typ": "serie",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
+   "genrer": [
+    "crm",
+    "drm",
+    "fml"
+   ],
+   "imdb": 7.6,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
   },
   {
    "id": "ts21621",
@@ -215,22 +234,21 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts18877",
+   "id": "ts286379",
    "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "titel": "Grace",
+   "originaltitel": "Grace",
+   "ar": 2021,
+   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
+   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
    "genrer": [
-    "cmy",
-    "hst",
-    "war"
+    "crm",
+    "drm"
    ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
+   "imdb": 7.4,
+   "sasonger": 6,
+   "tillagd": "2026-08-12"
   },
   {
    "id": "ts8175",
@@ -248,24 +266,6 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
-  },
-  {
-   "id": "ts258950",
-   "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
-   "genrer": [
-    "crm",
-    "drm",
-    "fml"
-   ],
-   "imdb": 7.6,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
   },
   {
    "id": "ts21447",
@@ -287,24 +287,6 @@
    "tillagd": "2024-01-17"
   },
   {
-   "id": "ts20116",
-   "typ": "serie",
-   "titel": "Happy Valley",
-   "originaltitel": "Happy Valley",
-   "ar": 2014,
-   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
-   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.5,
-   "sasonger": 3,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts36929",
    "typ": "serie",
    "titel": "Saknad, aldrig glömd",
@@ -322,6 +304,24 @@
    "imdb": 8.4,
    "sasonger": 7,
    "tillagd": "2026-05-06"
+  },
+  {
+   "id": "ts20116",
+   "typ": "serie",
+   "titel": "Happy Valley",
+   "originaltitel": "Happy Valley",
+   "ar": 2014,
+   "beskrivning": "Hyllad serie om polisinspektör Catherine Cawood som löser brott i en småstad i Yorkshire samtidigt som hon kämpar med sitt knepiga privatliv.",
+   "bild": "https://images.justwatch.com/poster/175650907/s166/happy-valley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/happy-valley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.5,
+   "sasonger": 3,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts11564",
@@ -488,24 +488,6 @@
    "tillagd": "2024-05-15"
   },
   {
-   "id": "ts441490",
-   "typ": "serie",
-   "titel": "Lynley",
-   "originaltitel": "Lynley",
-   "ar": 2025,
-   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
-   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2025-08-28"
-  },
-  {
    "id": "ts357650",
    "typ": "serie",
    "titel": "Bortom paradiset",
@@ -521,6 +503,24 @@
    "imdb": 7.4,
    "sasonger": 4,
    "tillagd": "2026-05-20"
+  },
+  {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts440132",
@@ -558,6 +558,24 @@
    "imdb": 5.8,
    "sasonger": 1,
    "tillagd": "2024-11-01"
+  },
+  {
+   "id": "ts441490",
+   "typ": "serie",
+   "titel": "Lynley",
+   "originaltitel": "Lynley",
+   "ar": 2025,
+   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
+   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 2,
+   "tillagd": "2025-08-28"
   },
   {
    "id": "ts321801",
@@ -729,7 +747,7 @@
     "drm",
     "trl"
    ],
-   "imdb": 6.8,
+   "imdb": 6.7,
    "sasonger": 5,
    "tillagd": "2026-01-27"
   },
@@ -768,24 +786,6 @@
    "imdb": 7.1,
    "sasonger": 1,
    "tillagd": "2026-08-21"
-  },
-  {
-   "id": "ts446708",
-   "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
   },
   {
    "id": "ts362915",
@@ -959,6 +959,23 @@
    "tillagd": "2024-01-11"
   },
   {
+   "id": "ts261152",
+   "typ": "serie",
+   "titel": "Stonehouse",
+   "originaltitel": "Stonehouse",
+   "ar": 2023,
+   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
+   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
+   "genrer": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": 6.8,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "ts328236",
    "typ": "serie",
    "titel": "Crossfire",
@@ -975,23 +992,6 @@
    "imdb": 5.8,
    "sasonger": 1,
    "tillagd": "2022-11-23"
-  },
-  {
-   "id": "ts261152",
-   "typ": "serie",
-   "titel": "Stonehouse",
-   "originaltitel": "Stonehouse",
-   "ar": 2023,
-   "beskrivning": "För att undkomma rykten om att vara bedragare och utländsk spion lanserar den brittiska parlamentsledamoten John Stonehouse en bisarr plan. Han ska iscensätta sin egen död och starta ett nytt liv i Australien. Dramakomedin Stonehouse är inspirerad av verkliga händelser i Storbritannien på 1970-talet.",
-   "bild": "https://images.justwatch.com/poster/320919946/s166/stonehouse.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/stonehouse",
-   "genrer": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": 6.8,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
   },
   {
    "id": "ts39247",

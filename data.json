@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T19:13Z",
+ "uppdaterad": "2026-12-14T21:07Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -163,21 +163,22 @@
    "tillagd": "2026-10-13"
   },
   {
-   "id": "ts10018",
+   "id": "ts258950",
    "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
    "genrer": [
-    "cmy",
-    "eur"
+    "crm",
+    "drm",
+    "fml"
    ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
+   "imdb": 7.6,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
   },
   {
    "id": "ts21621",
@@ -198,40 +199,21 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts258950",
+   "id": "ts10018",
    "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
-   "genrer": [
-    "crm",
-    "drm",
-    "fml"
-   ],
-   "imdb": 7.6,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
-  },
-  {
-   "id": "ts18877",
-   "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
    "genrer": [
     "cmy",
-    "hst",
-    "war"
+    "eur"
    ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts286379",
@@ -266,6 +248,24 @@
    "imdb": 8.6,
    "sasonger": 15,
    "tillagd": "2026-01-20"
+  },
+  {
+   "id": "ts18877",
+   "typ": "serie",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "genrer": [
+    "cmy",
+    "hst",
+    "war"
+   ],
+   "imdb": 8.4,
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
   },
   {
    "id": "ts21447",
@@ -379,6 +379,24 @@
    "tillagd": "2024-08-14"
   },
   {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
+  },
+  {
    "id": "ts20528",
    "typ": "serie",
    "titel": "Ett fall för Vera",
@@ -417,6 +435,23 @@
    "tillagd": "2026-09-29"
   },
   {
+   "id": "ts357650",
+   "typ": "serie",
+   "titel": "Bortom paradiset",
+   "originaltitel": "Beyond Paradise",
+   "ar": 2023,
+   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
+   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 4,
+   "tillagd": "2026-05-20"
+  },
+  {
    "id": "ts450529",
    "typ": "serie",
    "titel": "Art Detectives",
@@ -433,23 +468,6 @@
    "imdb": 6.8,
    "sasonger": 2,
    "tillagd": "2026-10-06"
-  },
-  {
-   "id": "ts357650",
-   "typ": "serie",
-   "titel": "Bortom paradiset",
-   "originaltitel": "Beyond Paradise",
-   "ar": 2023,
-   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
-   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 4,
-   "tillagd": "2026-05-20"
   },
   {
    "id": "ts414531",
@@ -502,24 +520,6 @@
    "imdb": 7.9,
    "sasonger": 5,
    "tillagd": "2024-05-15"
-  },
-  {
-   "id": "ts446708",
-   "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
   },
   {
    "id": "ts440132",
@@ -856,24 +856,6 @@
    "tillagd": "2026-02-13"
   },
   {
-   "id": "ts87069",
-   "typ": "serie",
-   "titel": "London Kills",
-   "originaltitel": "London Kills",
-   "ar": 2019,
-   "beskrivning": "Brutala mord, försvunna personer, nattsvarta motiv, allt är vardagsmat för Storbritanniens tuffaste elitstyrka av kriminalpoliser.",
-   "bild": "https://images.justwatch.com/poster/340644663/s166/london-kills.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/london-kills",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.8,
-   "sasonger": 4,
-   "tillagd": "2025-01-22"
-  },
-  {
    "id": "ts306247",
    "typ": "serie",
    "titel": "Ridley",
@@ -892,6 +874,24 @@
    "tillagd": "2024-12-18"
   },
   {
+   "id": "ts87069",
+   "typ": "serie",
+   "titel": "London Kills",
+   "originaltitel": "London Kills",
+   "ar": 2019,
+   "beskrivning": "Brutala mord, försvunna personer, nattsvarta motiv, allt är vardagsmat för Storbritanniens tuffaste elitstyrka av kriminalpoliser.",
+   "bild": "https://images.justwatch.com/poster/340644663/s166/london-kills.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/london-kills",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.8,
+   "sasonger": 4,
+   "tillagd": "2025-01-22"
+  },
+  {
    "id": "ts101645",
    "typ": "serie",
    "titel": "Visselblåsaren - En läkares kamp",
@@ -906,6 +906,22 @@
    "imdb": 7.6,
    "sasonger": 1,
    "tillagd": "2025-08-20"
+  },
+  {
+   "id": "ts65296",
+   "typ": "serie",
+   "titel": "The Inheritance",
+   "originaltitel": "The Inheritance",
+   "ar": 2023,
+   "beskrivning": "Tre syskon börjar nysta i sin fars oväntade död när de får reda på att de blivit arvlösa, och att allt kommer att gå till hans nya okända fru.",
+   "bild": "https://images.justwatch.com/poster/308543655/s166/the-inheritance.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-inheritance",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 6.1,
+   "sasonger": 1,
+   "tillagd": "2025-11-29"
   },
   {
    "id": "ts289810",
@@ -923,22 +939,6 @@
    "imdb": 7.2,
    "sasonger": 1,
    "tillagd": "2022-08-23"
-  },
-  {
-   "id": "ts65296",
-   "typ": "serie",
-   "titel": "The Inheritance",
-   "originaltitel": "The Inheritance",
-   "ar": 2023,
-   "beskrivning": "Tre syskon börjar nysta i sin fars oväntade död när de får reda på att de blivit arvlösa, och att allt kommer att gå till hans nya okända fru.",
-   "bild": "https://images.justwatch.com/poster/308543655/s166/the-inheritance.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-inheritance",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 6.1,
-   "sasonger": 1,
-   "tillagd": "2025-11-29"
   },
   {
    "id": "ts188369",

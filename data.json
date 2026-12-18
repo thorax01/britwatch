@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T11:02Z",
+ "uppdaterad": "2026-12-18T10:38Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -67,7 +67,8 @@
    "genrer": [
     "cmy",
     "crm",
-    "drm"
+    "drm",
+    "trl"
    ],
    "imdb": 8.1,
    "sasonger": 2,
@@ -127,6 +128,24 @@
    "tillagd": "2026-09-15"
   },
   {
+   "id": "ts18877",
+   "typ": "serie",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "genrer": [
+    "cmy",
+    "hst",
+    "war"
+   ],
+   "imdb": 8.4,
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
+  },
+  {
    "id": "ts32526",
    "typ": "serie",
    "titel": "Shetland",
@@ -145,24 +164,6 @@
    "tillagd": "2026-06-17"
   },
   {
-   "id": "ts439006",
-   "typ": "serie",
-   "titel": "Reunion",
-   "originaltitel": "Reunion",
-   "ar": 2025,
-   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
-   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2026-10-13"
-  },
-  {
    "id": "ts21621",
    "typ": "serie",
    "titel": "The Office",
@@ -179,6 +180,41 @@
    "imdb": 8.5,
    "sasonger": 3,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts10018",
+   "typ": "serie",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts439006",
+   "typ": "serie",
+   "titel": "Reunion",
+   "originaltitel": "Reunion",
+   "ar": 2025,
+   "beskrivning": "Den döve Daniel Brennan söker hämnd efter att ha avtjänat tio år i fängelse, dömd för mord. Samtidigt återfår han kontakten med sin dotter.",
+   "bild": "https://images.justwatch.com/poster/331595263/s166/reunion.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/reunion",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2026-10-13"
   },
   {
    "id": "ts258950",
@@ -216,41 +252,6 @@
    "tillagd": "2026-01-20"
   },
   {
-   "id": "ts18877",
-   "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
-   "genrer": [
-    "cmy",
-    "hst",
-    "war"
-   ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
-  },
-  {
-   "id": "ts10018",
-   "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts20116",
    "typ": "serie",
    "titel": "Happy Valley",
@@ -284,25 +285,6 @@
    "imdb": 7.4,
    "sasonger": 6,
    "tillagd": "2026-08-12"
-  },
-  {
-   "id": "ts11564",
-   "typ": "serie",
-   "titel": "Mord i Paradiset",
-   "originaltitel": "Death in Paradise",
-   "ar": 2011,
-   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
-   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
-   "genrer": [
-    "cmy",
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.8,
-   "sasonger": 15,
-   "tillagd": "2026-04-15"
   },
   {
    "id": "ts21447",
@@ -379,6 +361,25 @@
    "tillagd": "2024-08-14"
   },
   {
+   "id": "ts11564",
+   "typ": "serie",
+   "titel": "Mord i Paradiset",
+   "originaltitel": "Death in Paradise",
+   "ar": 2011,
+   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
+   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.8,
+   "sasonger": 15,
+   "tillagd": "2026-04-15"
+  },
+  {
    "id": "ts446708",
    "typ": "serie",
    "titel": "Coldwater",
@@ -435,24 +436,6 @@
    "tillagd": "2026-09-29"
   },
   {
-   "id": "ts450529",
-   "typ": "serie",
-   "titel": "Art Detectives",
-   "originaltitel": "Art Detectives",
-   "ar": 2025,
-   "beskrivning": "Fängslande kriminalserie med True Blood-stjärnan Stephen Moyer, om en engagerad polisduo som utreder mord och stölder i den brittiska konstvärlden.",
-   "bild": "https://images.justwatch.com/poster/332916102/s166/art-detectives.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/art-detectives",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.8,
-   "sasonger": 2,
-   "tillagd": "2026-10-06"
-  },
-  {
    "id": "ts357650",
    "typ": "serie",
    "titel": "Bortom paradiset",
@@ -470,21 +453,22 @@
    "tillagd": "2026-05-20"
   },
   {
-   "id": "ts4618",
+   "id": "ts450529",
    "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
+   "titel": "Art Detectives",
+   "originaltitel": "Art Detectives",
+   "ar": 2025,
+   "beskrivning": "Fängslande kriminalserie med True Blood-stjärnan Stephen Moyer, om en engagerad polisduo som utreder mord och stölder i den brittiska konstvärlden.",
+   "bild": "https://images.justwatch.com/poster/332916102/s166/art-detectives.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/art-detectives",
    "genrer": [
     "crm",
-    "drm"
+    "drm",
+    "trl"
    ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
+   "imdb": 6.8,
+   "sasonger": 2,
+   "tillagd": "2026-10-06"
   },
   {
    "id": "ts414531",
@@ -505,23 +489,38 @@
    "tillagd": "2026-08-25"
   },
   {
-   "id": "ts311095",
+   "id": "ts4618",
    "typ": "serie",
-   "titel": "Sister Boniface Mysteries",
-   "originaltitel": "Sister Boniface Mysteries",
-   "ar": 2022,
-   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
-   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
+  },
+  {
+   "id": "ts5804",
+   "typ": "serie",
+   "titel": "Helt hysteriskt",
+   "originaltitel": "Absolutely Fabulous",
+   "ar": 1992,
+   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
+   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
    "genrer": [
     "cmy",
-    "crm",
-    "drm",
-    "trl"
+    "eur"
    ],
-   "imdb": 7.2,
-   "sasonger": 4,
-   "tillagd": "2026-11-05"
+   "imdb": 8.2,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts345331",
@@ -596,6 +595,25 @@
    "tillagd": "2025-08-28"
   },
   {
+   "id": "ts311095",
+   "typ": "serie",
+   "titel": "Sister Boniface Mysteries",
+   "originaltitel": "Sister Boniface Mysteries",
+   "ar": 2022,
+   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
+   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.2,
+   "sasonger": 4,
+   "tillagd": "2026-11-05"
+  },
+  {
    "id": "ts321801",
    "typ": "serie",
    "titel": "Sherwood",
@@ -611,22 +629,6 @@
    "imdb": 7.4,
    "sasonger": 3,
    "tillagd": "2025-04-15"
-  },
-  {
-   "id": "ts492740",
-   "typ": "serie",
-   "titel": "The Lady",
-   "originaltitel": "The Lady",
-   "ar": 2026,
-   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
-   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 6.6,
-   "sasonger": 1,
-   "tillagd": "2026-02-23"
   },
   {
    "id": "ts351780",
@@ -645,21 +647,20 @@
    "tillagd": "2025-09-10"
   },
   {
-   "id": "ts5804",
+   "id": "ts492740",
    "typ": "serie",
-   "titel": "Helt hysteriskt",
-   "originaltitel": "Absolutely Fabulous",
-   "ar": 1992,
-   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
-   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
+   "titel": "The Lady",
+   "originaltitel": "The Lady",
+   "ar": 2026,
+   "beskrivning": "Jane Andrews' life changes overnight when she lands a dream job in Buckingham Palace and bonds with the Duchess of York.",
+   "bild": "https://images.justwatch.com/poster/348012448/s166/the-lady.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-lady",
    "genrer": [
-    "cmy",
-    "eur"
+    "drm"
    ],
-   "imdb": 8.2,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
+   "imdb": 6.6,
+   "sasonger": 1,
+   "tillagd": "2026-02-23"
   },
   {
    "id": "ts261229",
@@ -696,24 +697,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts472788",
-   "typ": "serie",
-   "titel": "Frauds",
-   "originaltitel": "Frauds",
-   "ar": 2025,
-   "beskrivning": "Brittiskt kriminaldrama där två gamla vänner och svindlarpartners återförenas och planerar en sista stöt på den spanska sydkusten.",
-   "bild": "https://images.justwatch.com/poster/337883521/s166/frauds.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/frauds",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 5.7,
-   "sasonger": 1,
-   "tillagd": "2026-02-16"
-  },
-  {
    "id": "ts291563",
    "typ": "serie",
    "titel": "Hope Street",
@@ -730,6 +713,24 @@
    "imdb": 6.7,
    "sasonger": 5,
    "tillagd": "2026-01-27"
+  },
+  {
+   "id": "ts472788",
+   "typ": "serie",
+   "titel": "Frauds",
+   "originaltitel": "Frauds",
+   "ar": 2025,
+   "beskrivning": "Brittiskt kriminaldrama där två gamla vänner och svindlarpartners återförenas och planerar en sista stöt på den spanska sydkusten.",
+   "bild": "https://images.justwatch.com/poster/337883521/s166/frauds.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/frauds",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 5.7,
+   "sasonger": 1,
+   "tillagd": "2026-02-16"
   },
   {
    "id": "ts43416",
@@ -784,24 +785,6 @@
    "tillagd": "2000-07-14"
   },
   {
-   "id": "ts379480",
-   "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "tm60828",
    "typ": "film",
    "titel": "The Best of Men",
@@ -818,6 +801,24 @@
    "imdb": 7.9,
    "sasonger": null,
    "tillagd": "2000-07-14"
+  },
+  {
+   "id": "ts379480",
+   "typ": "serie",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "tm222940",
@@ -872,6 +873,24 @@
    "tillagd": "2024-12-18"
   },
   {
+   "id": "ts87069",
+   "typ": "serie",
+   "titel": "London Kills",
+   "originaltitel": "London Kills",
+   "ar": 2019,
+   "beskrivning": "Brutala mord, försvunna personer, nattsvarta motiv, allt är vardagsmat för Storbritanniens tuffaste elitstyrka av kriminalpoliser.",
+   "bild": "https://images.justwatch.com/poster/340644663/s166/london-kills.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/london-kills",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.8,
+   "sasonger": 4,
+   "tillagd": "2025-01-22"
+  },
+  {
    "id": "ts20228",
    "typ": "serie",
    "titel": "Den skyldige",
@@ -889,24 +908,6 @@
    "imdb": 6.7,
    "sasonger": 1,
    "tillagd": "2026-11-05"
-  },
-  {
-   "id": "ts87069",
-   "typ": "serie",
-   "titel": "London Kills",
-   "originaltitel": "London Kills",
-   "ar": 2019,
-   "beskrivning": "Brutala mord, försvunna personer, nattsvarta motiv, allt är vardagsmat för Storbritanniens tuffaste elitstyrka av kriminalpoliser.",
-   "bild": "https://images.justwatch.com/poster/340644663/s166/london-kills.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/london-kills",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.8,
-   "sasonger": 4,
-   "tillagd": "2025-01-22"
   },
   {
    "id": "ts101645",

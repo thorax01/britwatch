@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T10:38Z",
+ "uppdaterad": "2026-12-19T10:08Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -75,6 +75,23 @@
    "tillagd": "2026-01-06"
   },
   {
+   "id": "ts18844",
+   "typ": "serie",
+   "titel": "Pang i bygget",
+   "originaltitel": "Fawlty Towers",
+   "ar": 1975,
+   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
+   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8.8,
+   "sasonger": 2,
+   "tillagd": "2026-11-09"
+  },
+  {
    "id": "ts305546",
    "typ": "serie",
    "titel": "Signora Volpe",
@@ -91,23 +108,6 @@
    "imdb": 7.2,
    "sasonger": 3,
    "tillagd": "2026-10-27"
-  },
-  {
-   "id": "ts18844",
-   "typ": "serie",
-   "titel": "Pang i bygget",
-   "originaltitel": "Fawlty Towers",
-   "ar": 1975,
-   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
-   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8.8,
-   "sasonger": 2,
-   "tillagd": "2026-11-09"
   },
   {
    "id": "ts67396",
@@ -128,22 +128,21 @@
    "tillagd": "2026-09-15"
   },
   {
-   "id": "ts18877",
+   "id": "ts10018",
    "typ": "serie",
-   "titel": "'Allå, 'allå, 'emliga armén",
-   "originaltitel": "'Allo 'Allo!",
-   "ar": 1984,
-   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
-   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
    "genrer": [
     "cmy",
-    "hst",
-    "war"
+    "eur"
    ],
-   "imdb": 8.4,
-   "sasonger": 9,
-   "tillagd": "2026-11-25"
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts32526",
@@ -182,21 +181,22 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts10018",
+   "id": "ts18877",
    "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
+   "titel": "'Allå, 'allå, 'emliga armén",
+   "originaltitel": "'Allo 'Allo!",
+   "ar": 1984,
+   "beskrivning": "Serien handlar om livet i den lilla tyskockuperade franska staden Nouvion under andra världskriget. René Artois och hans hustru Edith driver ett kafé tillsammans med de båda servitriserna Yvette Carte-Blanche och Maria Recamier, vilka René ständigt är otrogen med. Renés kafé fungerar dessutom som en samlingsplats för den franska motståndsrörelsen.",
+   "bild": "https://images.justwatch.com/poster/244688067/s166/alla-alla-emliga-armen.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/alla-alla-emliga-armen",
    "genrer": [
     "cmy",
-    "eur"
+    "hst",
+    "war"
    ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
+   "imdb": 8.4,
+   "sasonger": 9,
+   "tillagd": "2026-11-25"
   },
   {
    "id": "ts439006",
@@ -217,6 +217,23 @@
    "tillagd": "2026-10-13"
   },
   {
+   "id": "ts8175",
+   "typ": "serie",
+   "titel": "Barnmorskan i East End",
+   "originaltitel": "Call the Midwife",
+   "ar": 2012,
+   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
+   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
+   "genrer": [
+    "drm",
+    "hst"
+   ],
+   "imdb": 8.6,
+   "sasonger": 15,
+   "tillagd": "2026-01-20"
+  },
+  {
    "id": "ts258950",
    "typ": "serie",
    "titel": "Dödligt kapitel",
@@ -233,23 +250,6 @@
    "imdb": 7.6,
    "sasonger": 3,
    "tillagd": "2026-09-29"
-  },
-  {
-   "id": "ts8175",
-   "typ": "serie",
-   "titel": "Barnmorskan i East End",
-   "originaltitel": "Call the Midwife",
-   "ar": 2012,
-   "beskrivning": "Drama som följer livet för en grupp barnmorskor som arbetade i det fattiga East End i London under 1950-talet. Serien baseras på Jennifer Worths bästsäljande memoarer.",
-   "bild": "https://images.justwatch.com/poster/294800184/s166/call-the-midwife.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/call-the-midwife",
-   "genrer": [
-    "drm",
-    "hst"
-   ],
-   "imdb": 8.6,
-   "sasonger": 15,
-   "tillagd": "2026-01-20"
   },
   {
    "id": "ts20116",
@@ -324,24 +324,6 @@
    "tillagd": "2022-05-24"
   },
   {
-   "id": "ts36929",
-   "typ": "serie",
-   "titel": "Saknad, aldrig glömd",
-   "originaltitel": "Unforgotten",
-   "ar": 2015,
-   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
-   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
-   "genrer": [
-    "crm",
-    "drm",
-    "eur"
-   ],
-   "imdb": 8.4,
-   "sasonger": 7,
-   "tillagd": "2026-05-06"
-  },
-  {
    "id": "ts22228",
    "typ": "serie",
    "titel": "Morden i Midsomer",
@@ -378,6 +360,24 @@
    "imdb": 7.8,
    "sasonger": 15,
    "tillagd": "2026-04-15"
+  },
+  {
+   "id": "ts36929",
+   "typ": "serie",
+   "titel": "Saknad, aldrig glömd",
+   "originaltitel": "Unforgotten",
+   "ar": 2015,
+   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
+   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "genrer": [
+    "crm",
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 7,
+   "tillagd": "2026-05-06"
   },
   {
    "id": "ts446708",
@@ -436,23 +436,6 @@
    "tillagd": "2026-09-29"
   },
   {
-   "id": "ts357650",
-   "typ": "serie",
-   "titel": "Bortom paradiset",
-   "originaltitel": "Beyond Paradise",
-   "ar": 2023,
-   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
-   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 4,
-   "tillagd": "2026-05-20"
-  },
-  {
    "id": "ts450529",
    "typ": "serie",
    "titel": "Art Detectives",
@@ -469,6 +452,23 @@
    "imdb": 6.8,
    "sasonger": 2,
    "tillagd": "2026-10-06"
+  },
+  {
+   "id": "ts357650",
+   "typ": "serie",
+   "titel": "Bortom paradiset",
+   "originaltitel": "Beyond Paradise",
+   "ar": 2023,
+   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
+   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 4,
+   "tillagd": "2026-05-20"
   },
   {
    "id": "ts414531",
@@ -506,23 +506,6 @@
    "tillagd": "2026-07-15"
   },
   {
-   "id": "ts5804",
-   "typ": "serie",
-   "titel": "Helt hysteriskt",
-   "originaltitel": "Absolutely Fabulous",
-   "ar": 1992,
-   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
-   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8.2,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts345331",
    "typ": "serie",
    "titel": "Passenger",
@@ -540,6 +523,23 @@
    "imdb": 5.8,
    "sasonger": 1,
    "tillagd": "2024-11-01"
+  },
+  {
+   "id": "ts5804",
+   "typ": "serie",
+   "titel": "Helt hysteriskt",
+   "originaltitel": "Absolutely Fabulous",
+   "ar": 1992,
+   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
+   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8.2,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts440132",
@@ -697,24 +697,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts291563",
-   "typ": "serie",
-   "titel": "Hope Street",
-   "originaltitel": "Hope Street",
-   "ar": 2021,
-   "beskrivning": "Kriminaldrama om lokalpolisen och de hjälpsamma invånarna i kuststaden Port Devine på Nordirland.",
-   "bild": "https://images.justwatch.com/poster/257663275/s166/hope-street.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/hope-street",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.7,
-   "sasonger": 5,
-   "tillagd": "2026-01-27"
-  },
-  {
    "id": "ts472788",
    "typ": "serie",
    "titel": "Frauds",
@@ -751,6 +733,24 @@
    "tillagd": "2026-08-21"
   },
   {
+   "id": "ts291563",
+   "typ": "serie",
+   "titel": "Hope Street",
+   "originaltitel": "Hope Street",
+   "ar": 2021,
+   "beskrivning": "Kriminaldrama om lokalpolisen och de hjälpsamma invånarna i kuststaden Port Devine på Nordirland.",
+   "bild": "https://images.justwatch.com/poster/257663275/s166/hope-street.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/hope-street",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.7,
+   "sasonger": 5,
+   "tillagd": "2026-01-27"
+  },
+  {
    "id": "ts362915",
    "typ": "serie",
    "titel": "Archie",
@@ -785,24 +785,6 @@
    "tillagd": "2000-07-14"
   },
   {
-   "id": "tm60828",
-   "typ": "film",
-   "titel": "The Best of Men",
-   "originaltitel": "The Best of Men",
-   "ar": 2012,
-   "beskrivning": "Dr. Ludwig Guttman kommer som judisk flykting till England och får på grund av sin expertis inom arbete med delvis förlamade människor arbeta med patienter som brutit ryggraden. På det nya sjukhuset möter han många motgångar och en motvillighet att arbeta enligt hans nya metoder. En verklighetsbaserad TV-film om hur Dr. Guttemanns arbete senare gjorde så att han blev dubbad till riddare.",
-   "bild": "https://images.justwatch.com/poster/174959544/s166/the-best-of-men.webp",
-   "lank": "https://www.justwatch.com/se/film/the-best-of-men",
-   "genrer": [
-    "drm",
-    "hst",
-    "war"
-   ],
-   "imdb": 7.9,
-   "sasonger": null,
-   "tillagd": "2000-07-14"
-  },
-  {
    "id": "ts379480",
    "typ": "serie",
    "titel": "Payback",
@@ -819,6 +801,24 @@
    "imdb": 7.3,
    "sasonger": 1,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "tm60828",
+   "typ": "film",
+   "titel": "The Best of Men",
+   "originaltitel": "The Best of Men",
+   "ar": 2012,
+   "beskrivning": "Dr. Ludwig Guttman kommer som judisk flykting till England och får på grund av sin expertis inom arbete med delvis förlamade människor arbeta med patienter som brutit ryggraden. På det nya sjukhuset möter han många motgångar och en motvillighet att arbeta enligt hans nya metoder. En verklighetsbaserad TV-film om hur Dr. Guttemanns arbete senare gjorde så att han blev dubbad till riddare.",
+   "bild": "https://images.justwatch.com/poster/174959544/s166/the-best-of-men.webp",
+   "lank": "https://www.justwatch.com/se/film/the-best-of-men",
+   "genrer": [
+    "drm",
+    "hst",
+    "war"
+   ],
+   "imdb": 7.9,
+   "sasonger": null,
+   "tillagd": "2000-07-14"
   },
   {
    "id": "tm222940",

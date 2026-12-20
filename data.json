@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T10:08Z",
+ "uppdaterad": "2026-12-20T10:14Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -75,23 +75,6 @@
    "tillagd": "2026-01-06"
   },
   {
-   "id": "ts18844",
-   "typ": "serie",
-   "titel": "Pang i bygget",
-   "originaltitel": "Fawlty Towers",
-   "ar": 1975,
-   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
-   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8.8,
-   "sasonger": 2,
-   "tillagd": "2026-11-09"
-  },
-  {
    "id": "ts305546",
    "typ": "serie",
    "titel": "Signora Volpe",
@@ -108,6 +91,23 @@
    "imdb": 7.2,
    "sasonger": 3,
    "tillagd": "2026-10-27"
+  },
+  {
+   "id": "ts18844",
+   "typ": "serie",
+   "titel": "Pang i bygget",
+   "originaltitel": "Fawlty Towers",
+   "ar": 1975,
+   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
+   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8.8,
+   "sasonger": 2,
+   "tillagd": "2026-11-09"
   },
   {
    "id": "ts67396",
@@ -145,24 +145,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts32526",
-   "typ": "serie",
-   "titel": "Shetland",
-   "originaltitel": "Shetland",
-   "ar": 2013,
-   "beskrivning": "Kriminalkommissarie Jimmy Perez löser mordgåtor på öarna som ligger på gränsen mellan Nordsjön och Atlanten.",
-   "bild": "https://images.justwatch.com/poster/255377932/s166/shetland.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/shetland",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.3,
-   "sasonger": 11,
-   "tillagd": "2026-06-17"
-  },
-  {
    "id": "ts21621",
    "typ": "serie",
    "titel": "The Office",
@@ -179,6 +161,23 @@
    "imdb": 8.5,
    "sasonger": 3,
    "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts32526",
+   "typ": "serie",
+   "titel": "Shetland",
+   "originaltitel": "Shetland",
+   "ar": 2013,
+   "beskrivning": "Kriminalkommissarie Jimmy Perez löser mordgåtor på öarna som ligger på gränsen mellan Nordsjön och Atlanten.",
+   "bild": "https://images.justwatch.com/poster/255377932/s166/shetland.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/shetland",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 8.3,
+   "sasonger": 11,
+   "tillagd": "2026-06-17"
   },
   {
    "id": "ts18877",
@@ -252,6 +251,23 @@
    "tillagd": "2026-09-29"
   },
   {
+   "id": "ts286379",
+   "typ": "serie",
+   "titel": "Grace",
+   "originaltitel": "Grace",
+   "ar": 2021,
+   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
+   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 6,
+   "tillagd": "2026-08-12"
+  },
+  {
    "id": "ts20116",
    "typ": "serie",
    "titel": "Happy Valley",
@@ -268,23 +284,6 @@
    "imdb": 8.5,
    "sasonger": 3,
    "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts286379",
-   "typ": "serie",
-   "titel": "Grace",
-   "originaltitel": "Grace",
-   "ar": 2021,
-   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
-   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 6,
-   "tillagd": "2026-08-12"
   },
   {
    "id": "ts21447",
@@ -304,6 +303,25 @@
    "imdb": 8.4,
    "sasonger": 5,
    "tillagd": "2024-01-17"
+  },
+  {
+   "id": "ts11564",
+   "typ": "serie",
+   "titel": "Mord i Paradiset",
+   "originaltitel": "Death in Paradise",
+   "ar": 2011,
+   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
+   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
+   "genrer": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.8,
+   "sasonger": 15,
+   "tillagd": "2026-04-15"
   },
   {
    "id": "ts2287",
@@ -343,23 +361,22 @@
    "tillagd": "2024-08-14"
   },
   {
-   "id": "ts11564",
+   "id": "ts440132",
    "typ": "serie",
-   "titel": "Mord i Paradiset",
-   "originaltitel": "Death in Paradise",
-   "ar": 2011,
-   "beskrivning": "Den brittiske detektiven Richard Poole (spelad av Ben Miller) skickas till Saint Marie i Karibien för att lösa ett mord. Efter att han lyckats reda ut mordet får han stanna kvar där för att lösa framtida brott.",
-   "bild": "https://images.justwatch.com/poster/331479847/s166/death-in-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-in-paradise",
+   "titel": "Death Valley",
+   "originaltitel": "Death Valley",
+   "ar": 2025,
+   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
+   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
    "genrer": [
     "cmy",
-    "crm",
     "drm",
     "trl"
    ],
-   "imdb": 7.8,
-   "sasonger": 15,
-   "tillagd": "2026-04-15"
+   "imdb": 7.1,
+   "sasonger": 2,
+   "tillagd": "2026-07-31"
   },
   {
    "id": "ts36929",
@@ -471,24 +488,6 @@
    "tillagd": "2026-05-20"
   },
   {
-   "id": "ts414531",
-   "typ": "serie",
-   "titel": "After the Flood",
-   "originaltitel": "After the Flood",
-   "ar": 2024,
-   "beskrivning": "Spännande brittisk dramathrillerserie med Sophie Rundle. En man hittas död i en hiss efter en översvämning och frågor börjar uppstå kring dödsfallet.",
-   "bild": "https://images.justwatch.com/poster/321027152/s166/after-the-flood.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/after-the-flood",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.6,
-   "sasonger": 2,
-   "tillagd": "2026-08-25"
-  },
-  {
    "id": "ts4618",
    "typ": "serie",
    "titel": "Fader Brown",
@@ -542,24 +541,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts440132",
-   "typ": "serie",
-   "titel": "Death Valley",
-   "originaltitel": "Death Valley",
-   "ar": 2025,
-   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
-   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
-   "genrer": [
-    "cmy",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.1,
-   "sasonger": 2,
-   "tillagd": "2026-07-31"
-  },
-  {
    "id": "ts21839",
    "typ": "serie",
    "titel": "Skenet bedrar",
@@ -575,6 +556,24 @@
    "imdb": 7.9,
    "sasonger": 5,
    "tillagd": "2024-05-15"
+  },
+  {
+   "id": "ts414531",
+   "typ": "serie",
+   "titel": "After the Flood",
+   "originaltitel": "After the Flood",
+   "ar": 2024,
+   "beskrivning": "Spännande brittisk dramathrillerserie med Sophie Rundle. En man hittas död i en hiss efter en översvämning och frågor börjar uppstå kring dödsfallet.",
+   "bild": "https://images.justwatch.com/poster/321027152/s166/after-the-flood.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/after-the-flood",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.6,
+   "sasonger": 2,
+   "tillagd": "2026-08-25"
   },
   {
    "id": "ts441490",
@@ -838,23 +837,6 @@
    "tillagd": "2026-02-13"
   },
   {
-   "id": "ts289810",
-   "typ": "serie",
-   "titel": "The Thief, His Wife and the Canoe",
-   "originaltitel": "The Thief, His Wife and the Canoe",
-   "ar": 2022,
-   "beskrivning": "År 2002 paddlade fångvaktaren John Darwin ut på sjön och fejkade sin egen död för att få ut försäkringspengarna. Till hjälp hade han sin fru.",
-   "bild": "https://images.justwatch.com/poster/272395829/s166/the-thief-his-wife-and-the-canoe.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-thief-his-wife-and-the-canoe",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.2,
-   "sasonger": 1,
-   "tillagd": "2022-08-23"
-  },
-  {
    "id": "ts306247",
    "typ": "serie",
    "titel": "Ridley",
@@ -871,6 +853,23 @@
    "imdb": 6.9,
    "sasonger": 2,
    "tillagd": "2024-12-18"
+  },
+  {
+   "id": "ts289810",
+   "typ": "serie",
+   "titel": "The Thief, His Wife and the Canoe",
+   "originaltitel": "The Thief, His Wife and the Canoe",
+   "ar": 2022,
+   "beskrivning": "År 2002 paddlade fångvaktaren John Darwin ut på sjön och fejkade sin egen död för att få ut försäkringspengarna. Till hjälp hade han sin fru.",
+   "bild": "https://images.justwatch.com/poster/272395829/s166/the-thief-his-wife-and-the-canoe.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-thief-his-wife-and-the-canoe",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.2,
+   "sasonger": 1,
+   "tillagd": "2022-08-23"
   },
   {
    "id": "ts87069",

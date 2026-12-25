@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T11:40Z",
+ "uppdaterad": "2026-12-25T11:37Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -288,6 +288,24 @@
    "tillagd": "2026-04-15"
   },
   {
+   "id": "ts22228",
+   "typ": "serie",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "genrer": [
+    "crm",
+    "drm",
+    "eur"
+   ],
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
+  },
+  {
    "id": "ts21686",
    "typ": "serie",
    "titel": "Ett herrans liv",
@@ -303,59 +321,6 @@
    "imdb": 8,
    "sasonger": 5,
    "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts2287",
-   "typ": "serie",
-   "titel": "Poirot",
-   "originaltitel": "Poirot",
-   "ar": 1989,
-   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
-   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 8.6,
-   "sasonger": 13,
-   "tillagd": "2022-05-24"
-  },
-  {
-   "id": "ts21839",
-   "typ": "serie",
-   "titel": "Skenet bedrar",
-   "originaltitel": "Keeping Up Appearances",
-   "ar": 1990,
-   "beskrivning": "Hyacinth Bucket går hur långt som helst i sin jakt på perfektion och social status. Men vad Hyacinth än gör kan hon räkna med att hennes övriga familj kommer att ställa till det. För att hålla skenet uppe måste hon ständigt hitta på glamorösa förklaringar för att dölja sina släktingars förehavanden, i synnerhet när de kommer på oväntade besök.",
-   "bild": "https://images.justwatch.com/poster/293285676/s166/keeping-up-appearances.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/keeping-up-appearances",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 7.9,
-   "sasonger": 5,
-   "tillagd": "2024-05-15"
-  },
-  {
-   "id": "ts440132",
-   "typ": "serie",
-   "titel": "Death Valley",
-   "originaltitel": "Death Valley",
-   "ar": 2025,
-   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
-   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
-   "genrer": [
-    "cmy",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.1,
-   "sasonger": 2,
-   "tillagd": "2026-07-31"
   },
   {
    "id": "ts21447",
@@ -395,6 +360,24 @@
    "tillagd": "2026-05-06"
   },
   {
+   "id": "ts440132",
+   "typ": "serie",
+   "titel": "Death Valley",
+   "originaltitel": "Death Valley",
+   "ar": 2025,
+   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
+   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
+   "genrer": [
+    "cmy",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.1,
+   "sasonger": 2,
+   "tillagd": "2026-07-31"
+  },
+  {
    "id": "ts286379",
    "typ": "serie",
    "titel": "Grace",
@@ -412,22 +395,22 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts22228",
+   "id": "ts2287",
    "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "titel": "Poirot",
+   "originaltitel": "Poirot",
+   "ar": 1989,
+   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
+   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
    "genrer": [
     "crm",
     "drm",
-    "eur"
+    "trl"
    ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
+   "imdb": 8.6,
+   "sasonger": 13,
+   "tillagd": "2022-05-24"
   },
   {
    "id": "ts261229",
@@ -445,23 +428,6 @@
    "imdb": 7.1,
    "sasonger": 3,
    "tillagd": "2025-02-19"
-  },
-  {
-   "id": "ts357650",
-   "typ": "serie",
-   "titel": "Bortom paradiset",
-   "originaltitel": "Beyond Paradise",
-   "ar": 2023,
-   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
-   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.4,
-   "sasonger": 4,
-   "tillagd": "2026-05-20"
   },
   {
    "id": "ts20528",
@@ -483,22 +449,38 @@
    "tillagd": "2026-03-02"
   },
   {
-   "id": "ts446708",
+   "id": "ts21839",
    "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "titel": "Skenet bedrar",
+   "originaltitel": "Keeping Up Appearances",
+   "ar": 1990,
+   "beskrivning": "Hyacinth Bucket går hur långt som helst i sin jakt på perfektion och social status. Men vad Hyacinth än gör kan hon räkna med att hennes övriga familj kommer att ställa till det. För att hålla skenet uppe måste hon ständigt hitta på glamorösa förklaringar för att dölja sina släktingars förehavanden, i synnerhet när de kommer på oväntade besök.",
+   "bild": "https://images.justwatch.com/poster/293285676/s166/keeping-up-appearances.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/keeping-up-appearances",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 7.9,
+   "sasonger": 5,
+   "tillagd": "2024-05-15"
+  },
+  {
+   "id": "ts357650",
+   "typ": "serie",
+   "titel": "Bortom paradiset",
+   "originaltitel": "Beyond Paradise",
+   "ar": 2023,
+   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
+   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
    "genrer": [
     "crm",
-    "drm",
-    "trl"
+    "drm"
    ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
+   "imdb": 7.4,
+   "sasonger": 4,
+   "tillagd": "2026-05-20"
   },
   {
    "id": "ts526671",
@@ -519,6 +501,24 @@
    "imdb": 6.4,
    "sasonger": 1,
    "tillagd": "2026-09-29"
+  },
+  {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts450529",
@@ -608,24 +608,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts441490",
-   "typ": "serie",
-   "titel": "Lynley",
-   "originaltitel": "Lynley",
-   "ar": 2025,
-   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
-   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7,
-   "sasonger": 2,
-   "tillagd": "2025-08-28"
-  },
-  {
    "id": "ts414531",
    "typ": "serie",
    "titel": "After the Flood",
@@ -642,6 +624,24 @@
    "imdb": 6.6,
    "sasonger": 2,
    "tillagd": "2026-08-25"
+  },
+  {
+   "id": "ts441490",
+   "typ": "serie",
+   "titel": "Lynley",
+   "originaltitel": "Lynley",
+   "ar": 2025,
+   "beskrivning": "Kommissarie Thomas Lynley och kriminalinspektör Barbara Havers har inte mycket gemensamt. Han är Oxfordutbildad adelsman, hon är opolerad arbetarklass. Men båda kämpar för rättvisa och tillsammans bildar det omaka paret ett framgångsrikt team. Ny serieversion av Elizabeth Georges bästsäljande deckare.",
+   "bild": "https://images.justwatch.com/poster/334302016/s166/lynley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/lynley",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7,
+   "sasonger": 2,
+   "tillagd": "2025-08-28"
   },
   {
    "id": "ts311095",
@@ -696,24 +696,6 @@
    "tillagd": "2025-09-10"
   },
   {
-   "id": "ts472788",
-   "typ": "serie",
-   "titel": "Frauds",
-   "originaltitel": "Frauds",
-   "ar": 2025,
-   "beskrivning": "Brittiskt kriminaldrama där två gamla vänner och svindlarpartners återförenas och planerar en sista stöt på den spanska sydkusten.",
-   "bild": "https://images.justwatch.com/poster/337883521/s166/frauds.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/frauds",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 5.7,
-   "sasonger": 1,
-   "tillagd": "2026-02-16"
-  },
-  {
    "id": "ts43416",
    "typ": "serie",
    "titel": "Death in Holy Orders",
@@ -748,6 +730,24 @@
    "imdb": 6.7,
    "sasonger": 5,
    "tillagd": "2026-01-27"
+  },
+  {
+   "id": "ts472788",
+   "typ": "serie",
+   "titel": "Frauds",
+   "originaltitel": "Frauds",
+   "ar": 2025,
+   "beskrivning": "Brittiskt kriminaldrama där två gamla vänner och svindlarpartners återförenas och planerar en sista stöt på den spanska sydkusten.",
+   "bild": "https://images.justwatch.com/poster/337883521/s166/frauds.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/frauds",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 5.7,
+   "sasonger": 1,
+   "tillagd": "2026-02-16"
   },
   {
    "id": "ts362915",

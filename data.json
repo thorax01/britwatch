@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T11:58Z",
+ "uppdaterad": "2026-12-31T12:28Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -110,23 +110,6 @@
    "tillagd": "2026-10-27"
   },
   {
-   "id": "ts10018",
-   "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts32526",
    "typ": "serie",
    "titel": "Shetland",
@@ -142,6 +125,23 @@
    "imdb": 8.3,
    "sasonger": 11,
    "tillagd": "2026-06-17"
+  },
+  {
+   "id": "ts10018",
+   "typ": "serie",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts21621",
@@ -251,25 +251,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts258950",
-   "typ": "serie",
-   "titel": "Dödligt kapitel",
-   "originaltitel": "Magpie Murders",
-   "ar": 2022,
-   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
-   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
-   "genrer": [
-    "crm",
-    "drm",
-    "fml",
-    "trl"
-   ],
-   "imdb": 7.6,
-   "sasonger": 3,
-   "tillagd": "2026-09-29"
-  },
-  {
    "id": "ts11564",
    "typ": "serie",
    "titel": "Mord i Paradiset",
@@ -289,110 +270,40 @@
    "tillagd": "2026-04-15"
   },
   {
-   "id": "ts21686",
+   "id": "ts258950",
    "typ": "serie",
-   "titel": "Ett herrans liv",
-   "originaltitel": "The Vicar of Dibley",
-   "ar": 1994,
-   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
-   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
-   "genrer": [
-    "cmy",
-    "eur"
-   ],
-   "imdb": 8,
-   "sasonger": 5,
-   "tillagd": "2024-01-11"
-  },
-  {
-   "id": "ts36929",
-   "typ": "serie",
-   "titel": "Saknad, aldrig glömd",
-   "originaltitel": "Unforgotten",
-   "ar": 2015,
-   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
-   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "titel": "Dödligt kapitel",
+   "originaltitel": "Magpie Murders",
+   "ar": 2022,
+   "beskrivning": "Förläggaren Susan Ryeland får ett ofärdigt manus av känd deckarförfattare. Men när hon försöker få fatt i det sista kapitlet hamnar hon plötsligt mitt i ett chockerande mysterium som kommer att förändra hennes liv för alltid.",
+   "bild": "https://images.justwatch.com/poster/354888804/s166/dodligt-kapitel.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/dodligt-kapitel",
    "genrer": [
     "crm",
     "drm",
-    "eur"
-   ],
-   "imdb": 8.4,
-   "sasonger": 7,
-   "tillagd": "2026-05-06"
-  },
-  {
-   "id": "ts2287",
-   "typ": "serie",
-   "titel": "Poirot",
-   "originaltitel": "Poirot",
-   "ar": 1989,
-   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
-   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
-   "genrer": [
-    "crm",
-    "drm",
+    "fml",
     "trl"
    ],
-   "imdb": 8.6,
-   "sasonger": 13,
-   "tillagd": "2022-05-24"
+   "imdb": 7.6,
+   "sasonger": 3,
+   "tillagd": "2026-09-29"
   },
   {
-   "id": "ts446708",
+   "id": "ts357650",
    "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
-  },
-  {
-   "id": "ts22228",
-   "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
-   "genrer": [
-    "crm",
-    "drm",
-    "eur"
-   ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
-  },
-  {
-   "id": "ts286379",
-   "typ": "serie",
-   "titel": "Grace",
-   "originaltitel": "Grace",
-   "ar": 2021,
-   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
-   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
+   "titel": "Bortom paradiset",
+   "originaltitel": "Beyond Paradise",
+   "ar": 2023,
+   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
+   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
    "genrer": [
     "crm",
     "drm"
    ],
    "imdb": 7.4,
-   "sasonger": 6,
-   "tillagd": "2026-08-12"
+   "sasonger": 4,
+   "tillagd": "2026-05-20"
   },
   {
    "id": "ts21447",
@@ -414,39 +325,93 @@
    "tillagd": "2024-01-17"
   },
   {
-   "id": "ts440132",
+   "id": "ts36929",
    "typ": "serie",
-   "titel": "Death Valley",
-   "originaltitel": "Death Valley",
-   "ar": 2025,
-   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
-   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
+   "titel": "Saknad, aldrig glömd",
+   "originaltitel": "Unforgotten",
+   "ar": 2015,
+   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
+   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "genrer": [
+    "crm",
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 7,
+   "tillagd": "2026-05-06"
+  },
+  {
+   "id": "ts21686",
+   "typ": "serie",
+   "titel": "Ett herrans liv",
+   "originaltitel": "The Vicar of Dibley",
+   "ar": 1994,
+   "beskrivning": "Kyrkoherden i den lilla byn Dibley har gått bort och en ny har sökts. Här kommer Geraldine Granger in; en otraditionell, chokladälskande, rock n' roll-spelande kyrkoherde. Men det som verkligen upprör byborna är att hon är kvinna. Men det hindrar inte Geraldine från att bevisa sin värdighet och efter en tid accepterar byborna (med ett inflytelserikt undantag) henne som kyrkoherde i Dibley.",
+   "bild": "https://images.justwatch.com/poster/292544764/s166/the-vicar-of-dibley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-vicar-of-dibley",
    "genrer": [
     "cmy",
+    "eur"
+   ],
+   "imdb": 8,
+   "sasonger": 5,
+   "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts2287",
+   "typ": "serie",
+   "titel": "Poirot",
+   "originaltitel": "Poirot",
+   "ar": 1989,
+   "beskrivning": "Agatha Christies kända belgiska detektiv Hercule Poirot hamnar alltid i oförklarliga mysterier med sin vän kapten Hastings. Från England till medelhavet tar han upp kampen mot mördare, tjuvar och bedragare i en fängslande bana av olika brott.",
+   "bild": "https://images.justwatch.com/poster/304982853/s166/agatha-christies-poirot.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/agatha-christies-poirot",
+   "genrer": [
+    "crm",
     "drm",
     "trl"
    ],
-   "imdb": 7.1,
-   "sasonger": 2,
-   "tillagd": "2026-07-31"
+   "imdb": 8.6,
+   "sasonger": 13,
+   "tillagd": "2022-05-24"
   },
   {
-   "id": "ts357650",
+   "id": "ts22228",
    "typ": "serie",
-   "titel": "Bortom paradiset",
-   "originaltitel": "Beyond Paradise",
-   "ar": 2023,
-   "beskrivning": "Martha och Humphrey flyttar till Marthas hemort, pittoreska Shipton Abbott vid den engelska kusten. Staden visar sig ha hög brottslighet och åter igen får de tampas med illgärningar, den här gången på hemmaplan.\n\nSpin-off på Mord i paradiset.",
-   "bild": "https://images.justwatch.com/poster/331479694/s166/beyond-paradise.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/beyond-paradise",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
    "genrer": [
     "crm",
-    "drm"
+    "drm",
+    "eur"
    ],
-   "imdb": 7.4,
-   "sasonger": 4,
-   "tillagd": "2026-05-20"
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
+  },
+  {
+   "id": "ts446708",
+   "typ": "serie",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts526671",
@@ -467,6 +432,41 @@
    "imdb": 6.4,
    "sasonger": 1,
    "tillagd": "2026-09-29"
+  },
+  {
+   "id": "ts286379",
+   "typ": "serie",
+   "titel": "Grace",
+   "originaltitel": "Grace",
+   "ar": 2021,
+   "beskrivning": "Kriminaldrama som utspelar sig i Brighton där vi möter Roy Grace, en hängiven polis som är märkt av sin frus försvinnande flera år tidigare.",
+   "bild": "https://images.justwatch.com/poster/243050141/s166/grace-2021.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/grace-2021",
+   "genrer": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.4,
+   "sasonger": 6,
+   "tillagd": "2026-08-12"
+  },
+  {
+   "id": "ts440132",
+   "typ": "serie",
+   "titel": "Death Valley",
+   "originaltitel": "Death Valley",
+   "ar": 2025,
+   "beskrivning": "Den pensionerade skådespelaren John Chapel var en gång en oerhört populär tv-detektiv, men lever nu ett tillbakadraget liv i Wales. När hans granne blir mördad vill den ambitiösa kriminalinspektören Janie Mallowan ha hans hjälp. Tillsammans kan det omaka paret kanske lösa fallet – bara nu hennes chef inte får reda på något.",
+   "bild": "https://images.justwatch.com/poster/345652586/s166/death-valley-2025.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/death-valley-2025",
+   "genrer": [
+    "cmy",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.1,
+   "sasonger": 2,
+   "tillagd": "2026-07-31"
   },
   {
    "id": "ts261229",
@@ -664,6 +664,22 @@
    "tillagd": "2025-08-28"
   },
   {
+   "id": "ts351780",
+   "typ": "serie",
+   "titel": "The Light in the Hall",
+   "originaltitel": "Y Golau",
+   "ar": 2022,
+   "beskrivning": "Sharon Roberts sörjer fortfarande sin dotter Ela, som försvann 18 år tidigare. Strax efter Elas försvinnande erkänner den tystlåtne trädgårdsmästaren Joe att han är skyldig till hennes mord, men vägrar avslöja vad han har gjort med kroppen.",
+   "bild": "https://images.justwatch.com/poster/307480365/s166/the-light-in-the-hall.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-light-in-the-hall",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": null,
+   "sasonger": 2,
+   "tillagd": "2025-09-10"
+  },
+  {
    "id": "ts321801",
    "typ": "serie",
    "titel": "Sherwood",
@@ -679,22 +695,6 @@
    "imdb": 7.4,
    "sasonger": 3,
    "tillagd": "2025-04-15"
-  },
-  {
-   "id": "ts351780",
-   "typ": "serie",
-   "titel": "The Light in the Hall",
-   "originaltitel": "Y Golau",
-   "ar": 2022,
-   "beskrivning": "Sharon Roberts sörjer fortfarande sin dotter Ela, som försvann 18 år tidigare. Strax efter Elas försvinnande erkänner den tystlåtne trädgårdsmästaren Joe att han är skyldig till hennes mord, men vägrar avslöja vad han har gjort med kroppen.",
-   "bild": "https://images.justwatch.com/poster/307480365/s166/the-light-in-the-hall.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-light-in-the-hall",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": null,
-   "sasonger": 2,
-   "tillagd": "2025-09-10"
   },
   {
    "id": "ts43416",
@@ -713,24 +713,6 @@
    "imdb": 7.1,
    "sasonger": 1,
    "tillagd": "2026-08-21"
-  },
-  {
-   "id": "ts306247",
-   "typ": "serie",
-   "titel": "Ridley",
-   "originaltitel": "Ridley",
-   "ar": 2022,
-   "beskrivning": "Den pensionerade kriminalpolisen Alex Ridley (Adrian Dunbar) övertalas att komma tillbaka och hjälpa till som konsult i en mordutredning.",
-   "bild": "https://images.justwatch.com/poster/300655573/s166/ridley.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/ridley",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 6.9,
-   "sasonger": 2,
-   "tillagd": "2024-12-18"
   },
   {
    "id": "ts291563",
@@ -821,6 +803,24 @@
    "tillagd": "2000-07-14"
   },
   {
+   "id": "ts379480",
+   "typ": "serie",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
+  },
+  {
    "id": "tm222940",
    "typ": "film",
    "titel": "Lady Chatterleys älskare",
@@ -838,22 +838,22 @@
    "tillagd": "2026-02-13"
   },
   {
-   "id": "ts379480",
+   "id": "ts306247",
    "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "titel": "Ridley",
+   "originaltitel": "Ridley",
+   "ar": 2022,
+   "beskrivning": "Den pensionerade kriminalpolisen Alex Ridley (Adrian Dunbar) övertalas att komma tillbaka och hjälpa till som konsult i en mordutredning.",
+   "bild": "https://images.justwatch.com/poster/300655573/s166/ridley.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/ridley",
    "genrer": [
     "crm",
     "drm",
     "trl"
    ],
-   "imdb": 7.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
+   "imdb": 6.9,
+   "sasonger": 2,
+   "tillagd": "2024-12-18"
   },
   {
    "id": "ts87069",

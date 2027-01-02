@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T12:55Z",
+ "uppdaterad": "2027-01-02T11:35Z",
  "titlar": [
   {
    "id": "ts379172",
@@ -37,25 +37,6 @@
    "tillagd": "2024-01-11"
   },
   {
-   "id": "ts27630",
-   "typ": "serie",
-   "titel": "Line of Duty",
-   "originaltitel": "Line of Duty",
-   "ar": 2012,
-   "beskrivning": "Steve Arnott leder enheten AC-12 vars uppdrag är att bekämpa korruption inom den brittiska poliskåren.",
-   "bild": "https://images.justwatch.com/poster/139146765/s166/line-of-duty.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/line-of-duty",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl",
-    "eur"
-   ],
-   "imdb": 8.7,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts418689",
    "typ": "serie",
    "titel": "Ludwig – pusseldetektiven",
@@ -75,21 +56,40 @@
    "tillagd": "2026-01-06"
   },
   {
-   "id": "ts18844",
+   "id": "ts27630",
    "typ": "serie",
-   "titel": "Pang i bygget",
-   "originaltitel": "Fawlty Towers",
-   "ar": 1975,
-   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
-   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
+   "titel": "Line of Duty",
+   "originaltitel": "Line of Duty",
+   "ar": 2012,
+   "beskrivning": "Steve Arnott leder enheten AC-12 vars uppdrag är att bekämpa korruption inom den brittiska poliskåren.",
+   "bild": "https://images.justwatch.com/poster/139146765/s166/line-of-duty.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/line-of-duty",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.7,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
+  },
+  {
+   "id": "ts10018",
+   "typ": "serie",
+   "titel": "Svarte Orm",
+   "originaltitel": "Blackadder",
+   "ar": 1983,
+   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
+   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
    "genrer": [
     "cmy",
     "eur"
    ],
-   "imdb": 8.8,
-   "sasonger": 2,
-   "tillagd": "2026-11-09"
+   "imdb": 8,
+   "sasonger": 4,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts32526",
@@ -109,21 +109,21 @@
    "tillagd": "2026-06-17"
   },
   {
-   "id": "ts10018",
+   "id": "ts18844",
    "typ": "serie",
-   "titel": "Svarte Orm",
-   "originaltitel": "Blackadder",
-   "ar": 1983,
-   "beskrivning": "Rowan Atkinson spelar den sluga ränksmidaren Edmund Blackadder, en av TV-historiens största antihjältar, i den tidlösa komediklassikern Svarte Orm som utspelar sig under olika perioder av den brittiska historien. Tony Robinson spelar hans tålmodige passopp som alltid söker efter en listig plan som ska hjälpa dem ur svåra situationer, medan övriga roller kompletteras av 1980-talets största komiker.",
-   "bild": "https://images.justwatch.com/poster/295500981/s166/svarte-orm.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/svarte-orm",
+   "titel": "Pang i bygget",
+   "originaltitel": "Fawlty Towers",
+   "ar": 1975,
+   "beskrivning": "Basil är en hårt arbetande hotellägare vars liv är förpestat av döda gäster, hotellinspektörer, sin gnälliga fru Sybil och inte minst den frustrerande servitören Manuel från Barcelona.",
+   "bild": "https://images.justwatch.com/poster/292539770/s166/fawlty-towers.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/fawlty-towers",
    "genrer": [
     "cmy",
     "eur"
    ],
-   "imdb": 8,
-   "sasonger": 4,
-   "tillagd": "2024-01-11"
+   "imdb": 8.8,
+   "sasonger": 2,
+   "tillagd": "2026-11-09"
   },
   {
    "id": "ts305546",
@@ -197,24 +197,6 @@
    "tillagd": "2026-11-25"
   },
   {
-   "id": "ts67396",
-   "typ": "serie",
-   "titel": "Ghosts",
-   "originaltitel": "Ghosts",
-   "ar": 2019,
-   "beskrivning": "Alison och Mike tror inte sina öron när de får reda på att de fått ärva en vacker gammal herrgård på engelska landsbygden. Vad paret inte vet är att huset redan är bebott av ett gäng spöken som inte verkar speciellt förtjusta i nykomlingarna.",
-   "bild": "https://images.justwatch.com/poster/249686524/s166/ghosts.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/ghosts",
-   "genrer": [
-    "cmy",
-    "fnt",
-    "scf"
-   ],
-   "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2026-09-15"
-  },
-  {
    "id": "ts439006",
    "typ": "serie",
    "titel": "Reunion",
@@ -231,6 +213,24 @@
    "imdb": 7,
    "sasonger": 1,
    "tillagd": "2026-10-13"
+  },
+  {
+   "id": "ts67396",
+   "typ": "serie",
+   "titel": "Ghosts",
+   "originaltitel": "Ghosts",
+   "ar": 2019,
+   "beskrivning": "Alison och Mike tror inte sina öron när de får reda på att de fått ärva en vacker gammal herrgård på engelska landsbygden. Vad paret inte vet är att huset redan är bebott av ett gäng spöken som inte verkar speciellt förtjusta i nykomlingarna.",
+   "bild": "https://images.justwatch.com/poster/249686524/s166/ghosts.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/ghosts",
+   "genrer": [
+    "cmy",
+    "fnt",
+    "scf"
+   ],
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2026-09-15"
   },
   {
    "id": "ts20116",
@@ -251,6 +251,24 @@
    "tillagd": "2024-01-11"
   },
   {
+   "id": "ts36929",
+   "typ": "serie",
+   "titel": "Saknad, aldrig glömd",
+   "originaltitel": "Unforgotten",
+   "ar": 2015,
+   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
+   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
+   "genrer": [
+    "crm",
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.4,
+   "sasonger": 7,
+   "tillagd": "2026-05-06"
+  },
+  {
    "id": "ts11564",
    "typ": "serie",
    "titel": "Mord i Paradiset",
@@ -268,24 +286,6 @@
    "imdb": 7.8,
    "sasonger": 15,
    "tillagd": "2026-04-15"
-  },
-  {
-   "id": "ts36929",
-   "typ": "serie",
-   "titel": "Saknad, aldrig glömd",
-   "originaltitel": "Unforgotten",
-   "ar": 2015,
-   "beskrivning": "Kommissarie Cassie Stuart är en av de mest begåvade mordutredarna vid The Met i London, och när ett skelett hittas efter att ha varit begravt i 39 år under golvet i en källare, kallas hon in för att lösa fallet. Tillsammans med kollegan Sunny Khan börjar Cassie gräva i offrets förflutna och upptäcker lögner som bevarats i nästan 40 års tid.",
-   "bild": "https://images.justwatch.com/poster/355103052/s166/unforgotten.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/unforgotten",
-   "genrer": [
-    "crm",
-    "drm",
-    "eur"
-   ],
-   "imdb": 8.4,
-   "sasonger": 7,
-   "tillagd": "2026-05-06"
   },
   {
    "id": "ts258950",
@@ -327,23 +327,23 @@
    "tillagd": "2026-09-29"
   },
   {
-   "id": "ts311095",
+   "id": "ts21447",
    "typ": "serie",
-   "titel": "Sister Boniface Mysteries",
-   "originaltitel": "Sister Boniface Mysteries",
-   "ar": 2022,
-   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
-   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
+   "titel": "Luther",
+   "originaltitel": "Luther",
+   "ar": 2010,
+   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
+   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/luther",
    "genrer": [
-    "cmy",
     "crm",
     "drm",
-    "trl"
+    "trl",
+    "eur"
    ],
-   "imdb": 7.2,
-   "sasonger": 4,
-   "tillagd": "2026-11-05"
+   "imdb": 8.4,
+   "sasonger": 5,
+   "tillagd": "2024-01-17"
   },
   {
    "id": "ts2287",
@@ -364,22 +364,21 @@
    "tillagd": "2022-05-24"
   },
   {
-   "id": "ts22228",
+   "id": "ts261229",
    "typ": "serie",
-   "titel": "Morden i Midsomer",
-   "originaltitel": "Midsomer Murders",
-   "ar": 1997,
-   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
-   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
+   "titel": "The Cleaner",
+   "originaltitel": "The Cleaner",
+   "ar": 2021,
+   "beskrivning": "Det är polisens uppgift att städa rent i staden och Wickys jobb att städa brottsplatserna. Längs resan möter han en mängd ovanliga typer.",
+   "bild": "https://images.justwatch.com/poster/251239339/s166/the-cleaner-2021.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/the-cleaner-2021",
    "genrer": [
-    "crm",
-    "drm",
-    "eur"
+    "cmy",
+    "crm"
    ],
-   "imdb": 7.9,
-   "sasonger": 26,
-   "tillagd": "2024-08-14"
+   "imdb": 7.1,
+   "sasonger": 3,
+   "tillagd": "2025-02-19"
   },
   {
    "id": "ts21686",
@@ -417,40 +416,22 @@
    "tillagd": "2026-07-31"
   },
   {
-   "id": "ts4618",
+   "id": "ts446708",
    "typ": "serie",
-   "titel": "Fader Brown",
-   "originaltitel": "Father Brown",
-   "ar": 2013,
-   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
-   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
-   "genrer": [
-    "crm",
-    "drm"
-   ],
-   "imdb": 7.8,
-   "sasonger": 13,
-   "tillagd": "2026-07-15"
-  },
-  {
-   "id": "ts21447",
-   "typ": "serie",
-   "titel": "Luther",
-   "originaltitel": "Luther",
-   "ar": 2010,
-   "beskrivning": "Luther, en Londonpolis som jobbar på enheten för grova brott, har en begåvning för att se samband och en snillrik snabbtänkthet. Han ställs inför en rad psykologiska duster mellan förövare och offer. Men när insatserna blir allt högre och mer personliga, lockas ensamvargen Luther att gå över gränsen.",
-   "bild": "https://images.justwatch.com/poster/102366090/s166/luther.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/luther",
+   "titel": "Coldwater",
+   "originaltitel": "Coldwater",
+   "ar": 2025,
+   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
+   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
    "genrer": [
     "crm",
     "drm",
-    "trl",
-    "eur"
+    "trl"
    ],
-   "imdb": 8.4,
-   "sasonger": 5,
-   "tillagd": "2024-01-17"
+   "imdb": 6.2,
+   "sasonger": 1,
+   "tillagd": "2026-05-07"
   },
   {
    "id": "ts357650",
@@ -470,22 +451,22 @@
    "tillagd": "2026-05-20"
   },
   {
-   "id": "ts446708",
+   "id": "ts22228",
    "typ": "serie",
-   "titel": "Coldwater",
-   "originaltitel": "Coldwater",
-   "ar": 2025,
-   "beskrivning": "John flyttar med sin familj till en pittoresk småstad i Skottland. Där blir han genast vän med sin nya granne, Tommy, som bär på mörka hemligheter.",
-   "bild": "https://images.justwatch.com/poster/335913496/s166/coldwater.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/coldwater",
+   "titel": "Morden i Midsomer",
+   "originaltitel": "Midsomer Murders",
+   "ar": 1997,
+   "beskrivning": "Ingenting är som det verkar bakom de välklippta häckarna i de pittoreska byarna i det idylliska engelska grevskapet Midsomer. Under det sömniga bylivets lugna yta lurar mörka hemligheter, skandaler och ren ondska. John Nettles spelar huvudrollen som den humoristiske tankfulle och metodiska kommissarie Barnaby. ",
+   "bild": "https://images.justwatch.com/poster/292064000/s166/midsomer-murders.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/midsomer-murders",
    "genrer": [
     "crm",
     "drm",
-    "trl"
+    "eur"
    ],
-   "imdb": 6.2,
-   "sasonger": 1,
-   "tillagd": "2026-05-07"
+   "imdb": 7.9,
+   "sasonger": 26,
+   "tillagd": "2024-08-14"
   },
   {
    "id": "ts286379",
@@ -505,38 +486,40 @@
    "tillagd": "2026-08-12"
   },
   {
-   "id": "ts5804",
+   "id": "ts4618",
    "typ": "serie",
-   "titel": "Helt hysteriskt",
-   "originaltitel": "Absolutely Fabulous",
-   "ar": 1992,
-   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
-   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
+   "titel": "Fader Brown",
+   "originaltitel": "Father Brown",
+   "ar": 2013,
+   "beskrivning": "Katolska prästen Brown har en särskild fallenhet för att lösa kluriga brott i ett brittiskt litet samhälle. Fader Brown är en brittisk deckarserie baserad på historier av GK Chesterton.",
+   "bild": "https://images.justwatch.com/poster/297247551/s166/father-brown.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/father-brown",
    "genrer": [
-    "cmy",
-    "eur"
+    "crm",
+    "drm"
    ],
-   "imdb": 8.2,
-   "sasonger": 6,
-   "tillagd": "2024-01-11"
+   "imdb": 7.8,
+   "sasonger": 13,
+   "tillagd": "2026-07-15"
   },
   {
-   "id": "ts261229",
+   "id": "ts311095",
    "typ": "serie",
-   "titel": "The Cleaner",
-   "originaltitel": "The Cleaner",
-   "ar": 2021,
-   "beskrivning": "Det är polisens uppgift att städa rent i staden och Wickys jobb att städa brottsplatserna. Längs resan möter han en mängd ovanliga typer.",
-   "bild": "https://images.justwatch.com/poster/251239339/s166/the-cleaner-2021.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/the-cleaner-2021",
+   "titel": "Sister Boniface Mysteries",
+   "originaltitel": "Sister Boniface Mysteries",
+   "ar": 2022,
+   "beskrivning": "Nunnan syster Boniface hjälper traktens polis att lösa mordfall i denna underhållande deckarserie som utspelar sig i 1960-talets Storbritannien.",
+   "bild": "https://images.justwatch.com/poster/315814402/s166/sister-boniface-mysteries.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/sister-boniface-mysteries",
    "genrer": [
     "cmy",
-    "crm"
+    "crm",
+    "drm",
+    "trl"
    ],
-   "imdb": 7.1,
-   "sasonger": 3,
-   "tillagd": "2025-02-19"
+   "imdb": 7.2,
+   "sasonger": 4,
+   "tillagd": "2026-11-05"
   },
   {
    "id": "ts20528",
@@ -573,6 +556,23 @@
    "imdb": 7.9,
    "sasonger": 5,
    "tillagd": "2024-05-15"
+  },
+  {
+   "id": "ts5804",
+   "typ": "serie",
+   "titel": "Helt hysteriskt",
+   "originaltitel": "Absolutely Fabulous",
+   "ar": 1992,
+   "beskrivning": "Möt Edina och Patsy, två medelålders kvinnor som desperat söker glamour och berömmelse i Londons hippaste kretsar. De har dock ingen större koll på vad som är rätt eller fel och då de slaviskt följer alla modetrender, bantar, kedjeröker och missbrukar champagnedrinkar i sin jakt på framgång blir deras dagar helt hysteriska.",
+   "bild": "https://images.justwatch.com/poster/293001482/s166/absolutely-fabulous.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/absolutely-fabulous",
+   "genrer": [
+    "cmy",
+    "eur"
+   ],
+   "imdb": 8.2,
+   "sasonger": 6,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts492740",
@@ -751,22 +751,6 @@
    "tillagd": "2026-02-16"
   },
   {
-   "id": "ts362915",
-   "typ": "serie",
-   "titel": "Archie",
-   "originaltitel": "Archie: The Man Who Became Cary Grant",
-   "ar": 2023,
-   "beskrivning": "Jason Isaacs (från Harry Potter-filmerna) spelar Archie Leach, mannen som skulle komma att bli Cary Grant, en av Hollywoods största stjärnor.",
-   "bild": "https://images.justwatch.com/poster/310143112/s166/archie-the-man-who-became-cary-grant.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/archie-the-man-who-became-cary-grant",
-   "genrer": [
-    "drm"
-   ],
-   "imdb": 7,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts20228",
    "typ": "serie",
    "titel": "Den skyldige",
@@ -784,6 +768,22 @@
    "imdb": 6.7,
    "sasonger": 1,
    "tillagd": "2026-11-05"
+  },
+  {
+   "id": "ts362915",
+   "typ": "serie",
+   "titel": "Archie",
+   "originaltitel": "Archie: The Man Who Became Cary Grant",
+   "ar": 2023,
+   "beskrivning": "Jason Isaacs (från Harry Potter-filmerna) spelar Archie Leach, mannen som skulle komma att bli Cary Grant, en av Hollywoods största stjärnor.",
+   "bild": "https://images.justwatch.com/poster/310143112/s166/archie-the-man-who-became-cary-grant.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/archie-the-man-who-became-cary-grant",
+   "genrer": [
+    "drm"
+   ],
+   "imdb": 7,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "tm224629",
@@ -839,24 +839,6 @@
    "tillagd": "2026-02-13"
   },
   {
-   "id": "ts379480",
-   "typ": "serie",
-   "titel": "Payback",
-   "originaltitel": "Payback",
-   "ar": 2023,
-   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
-   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
-   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
-   "genrer": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.3,
-   "sasonger": 1,
-   "tillagd": "2024-01-11"
-  },
-  {
    "id": "ts306247",
    "typ": "serie",
    "titel": "Ridley",
@@ -873,6 +855,24 @@
    "imdb": 6.9,
    "sasonger": 2,
    "tillagd": "2024-12-18"
+  },
+  {
+   "id": "ts379480",
+   "typ": "serie",
+   "titel": "Payback",
+   "originaltitel": "Payback",
+   "ar": 2023,
+   "beskrivning": "Lexie Noble lever ett idylliskt liv i Edinburghs förorter. Hon har ingen aning om att hennes man tvättar pengar i stor skala åt den ökända brottslingen Cal Morris. Makens varje steg övervakas av kriminalpolisen, som är fast besluten att ställa Cal Morris inför rätta.",
+   "bild": "https://images.justwatch.com/poster/308654552/s166/payback-2023.webp",
+   "lank": "https://www.justwatch.com/se/tv-serie/payback-2023",
+   "genrer": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
+   "sasonger": 1,
+   "tillagd": "2024-01-11"
   },
   {
    "id": "ts87069",
